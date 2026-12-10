@@ -1,0 +1,182 @@
+---
+# Besluit bouwwerken leefomgeving, article 7.10 only. Text and header copied unchanged from
+# MinBZK/regelrecht-corpus (branch development, version 2026-09-24); machine_readable is ours.
+$schema: https://raw.githubusercontent.com/NederlandseDigitaleDienst/regelrecht/refs/tags/schema-v0.8.25/schema/v0.8.25/schema.json
+$id: besluit_bouwwerken_leefomgeving
+regulatory_layer: AMVB
+publication_date: '2023-11-27'
+valid_from: '2026-09-24'
+bwb_id: BWBR0041297
+url: https://wetten.overheid.nl/BWBR0041297/2026-09-24
+articles:
+  - number: '7.10'
+    text: |-
+      1 Het is verboden een bouwwerk of gedeelte daarvan te slopen als daarbij asbest wordt verwijderd of de hoeveelheid
+      sloopafval naar redelijke inschatting meer dan 10 m3 bedraagt, zonder dit ten minste vier weken voor het begin van
+      de sloopwerkzaamheden te melden.
+
+      2 De in het eerste lid genoemde termijn is ten minste een week als:
+
+      a. de sloopwerkzaamheden in het kader van reparatie- of mutatieonderhoudswerkzaamheden worden verricht aan een
+      asbesthoudende toepassing en handhaving van de termijn tot onnodige leegstand zou leiden of het gebruiksgenot van
+      het bouwwerk ernstig zou belemmeren; of
+
+      b. de sloopwerkzaamheden bestaan uit het anders dan in de uitoefening van een beroep of bedrijf in zijn geheel
+      verwijderen van geschroefde, asbesthoudende platen waarin de asbestvezels hechtgebonden zijn, anders dan dakleien,
+      of van asbesthoudende vloertegels of niet-gelijmde, asbesthoudende vloerbedekking, uit een woonfunctie of
+      nevengebruiksfunctie daarvan, voor zover die woonfunctie of die nevengebruiksfunctie niet in het kader van een
+      beroep of bedrijf wordt gebruikt of bedoeld is voor gebruik in dat kader en de oppervlakte van de te verwijderen
+      asbesthoudende platen, vloertegels of vloerbedekking in totaal ten hoogste 35 m2 bedraagt.
+
+      3 Als dit naar het oordeel van het bevoegd gezag nodig is, kan worden afgeweken van de in het eerste en tweede lid
+      genoemde termijnen.
+
+      4 Het eerste lid is niet van toepassing op het:
+
+      a. slopen van een seizoensgebonden bouwwerk;
+
+      b. slopen op grond van een maatwerkvoorschrift als bedoeld in [artikel 3.6][ref1], of van een besluit tot oplegging
+      van een last onder bestuursdwang of last onder dwangsom; en
+
+      c. slopen dat alleen bestaat uit het in de uitoefening van een beroep of bedrijf:
+
+      1°. geheel of gedeeltelijk verwijderen van asbesthoudende waterleidingbuizen, gasleidingbuizen, rioolleidingbuizen,
+      telecombuizen en mantelbuizen, voor zover deze deel uitmaken van een ondergronds openbaar water-, gas-, elektra-,
+      riool- of telecomleidingnet;
+
+      2°. geheel of gedeeltelijk verwijderen van asbesthoudende geklemde vloerplaten onder een verwarmingstoestel;
+
+      3°. als een geheel verwijderen van asbesthoudende verwarmingstoestellen;
+
+      4°. geheel of gedeeltelijk verwijderen van asbesthoudende beglazingskit dat is verwerkt in de constructie van een
+      kas;
+
+      5°. geheel of gedeeltelijk verwijderen van asbesthoudende rem- en frictiematerialen;
+
+      6°. geheel of gedeeltelijk verwijderen van asbesthoudende pakkingen uit:
+
+      i. een verbrandingsmotor;
+
+      ii. een verwarmingstoestel met een nominaal vermogen dat lager is dan 2.250 kW; of
+
+      iii. een procesinstallatie of onderdelen van een procesinstallatie, inclusief aan- en afvoerende leidingen; en
+
+      7°. geheel of gedeeltelijk verwijderen van gas- en elektrotechnische componenten die aanwezig zijn
+      in een distributiesysteem, bedoeld in [artikel 1.1 van de Energiewet][ref2], door of vanwege een
+      distributiesysteembeheerder, bedoeld in artikel 1.1 van die wet.
+
+      5 Een sloopmelding kan betrekking hebben op meerdere bouwwerken op hetzelfde terrein of op met elkaar samenhangende
+      terreinen.
+
+
+      [ref1]: https://wetten.overheid.nl/BWBR0041297#Artikel3.6
+      [ref2]: https://wetten.overheid.nl/BWBR0050714#Artikel1.1
+    url: https://wetten.overheid.nl/BWBR0041297/2026-09-24#Artikel7.10
+    references:
+      - id: ref1
+        bwb_id: BWBR0041297
+        artikel: '3.6'
+        hoofdstuk: '3'
+        afdeling: '3.1'
+      - id: ref2
+        bwb_id: BWBR0050714
+        artikel: '1.1'
+    machine_readable:
+      # Spike, Group 10 EPA221B, 2026-12-06. Drafted with an AI coding tool (Claude);
+      # not reviewed by a lawyer, so unverified.
+      # Modelled: lid 1 (when a notification is needed), lid 2 and 3 (the term),
+      # lid 4 (exceptions) as one fact the caller states.
+      # Not modelled: the separate grounds of lid 2 (a, b) and lid 4 (a to c);
+      # each is one yes/no parameter here. Lid 5 has no logic.
+      open_terms:
+        # Lid 3: "Als dit naar het oordeel van het bevoegd gezag nodig is, kan
+        # worden afgeweken van de in het eerste en tweede lid genoemde termijnen."
+        # A power, not a duty, and decided per case: nothing to compute. Two
+        # terms, both the authority's own: whether it deviates, and to what.
+        # Without a finding the statutory term stands (the default of the first).
+        - id: bevoegd_gezag_wijkt_af_van_termijn
+          type: boolean
+          required: false
+          decided_per_case_by: het bevoegd gezag (artikel 7.10, derde lid)
+          legal_basis: artikel 7.10, derde lid, Besluit bouwwerken leefomgeving
+          description: >-
+            Of het bevoegd gezag het in dit geval nodig oordeelt af te wijken
+            van de termijnen van het eerste en tweede lid.
+          default:
+            actions:
+              - output: bevoegd_gezag_wijkt_af_van_termijn
+                value: false
+        - id: afwijkende_meldtermijn_weken
+          type: number
+          required: false
+          decided_per_case_by: het bevoegd gezag (artikel 7.10, derde lid)
+          legal_basis: artikel 7.10, derde lid, Besluit bouwwerken leefomgeving
+          description: >-
+            De termijn in weken die het bevoegd gezag in dit geval stelt als
+            het afwijkt.
+      execution:
+        produces:
+          legal_character: INFORMATIEF
+          decision_type: GEEN_BESLUIT
+        parameters:
+          - name: asbest_wordt_verwijderd
+            type: boolean
+            required: false
+            description: Of bij het slopen asbest wordt verwijderd (lid 1).
+          - name: sloopafval_m3
+            type: number
+            required: false
+            description: De hoeveelheid sloopafval naar redelijke inschatting, in m3 (lid 1).
+          - name: uitzondering_vierde_lid_van_toepassing
+            type: boolean
+            required: false
+            description: Of het slopen onder een van de uitzonderingen van lid 4, onder a tot en met c, valt.
+          - name: verkorte_termijn_tweede_lid_van_toepassing
+            type: boolean
+            required: false
+            description: Of een van de gevallen van lid 2, onder a of b, zich voordoet.
+        output:
+          - name: sloopmelding_vereist
+            type: boolean
+            description: Of het slopen vooraf gemeld moet worden (lid 1 en 4).
+          - name: minimale_meldtermijn_weken
+            type: number
+            nullable: true
+            description: Hoeveel weken voor het begin van de sloopwerkzaamheden de melding ten minste gedaan moet zijn (lid 1, 2 en 3).
+        actions:
+          # Lid 1: asbest wordt verwijderd, of meer dan 10 m3 sloopafval.
+          # Lid 4: tenzij een uitzondering geldt.
+          - output: sloopmelding_vereist
+            value:
+              operation: AND
+              conditions:
+                - operation: OR
+                  conditions:
+                    - operation: EQUALS
+                      subject: $asbest_wordt_verwijderd
+                      value: true
+                    - operation: GREATER_THAN
+                      subject: $sloopafval_m3
+                      value: 10
+                - operation: NOT
+                  value:
+                    operation: EQUALS
+                    subject: $uitzondering_vierde_lid_van_toepassing
+                    value: true
+          # Lid 3 gaat voor (het bevoegd gezag wijkt af), dan lid 2 (een week),
+          # anders lid 1 (vier weken).
+          - output: minimale_meldtermijn_weken
+            value:
+              operation: IF
+              cases:
+                - when:
+                    operation: EQUALS
+                    subject: $bevoegd_gezag_wijkt_af_van_termijn
+                    value: true
+                  then: $afwijkende_meldtermijn_weken
+                - when:
+                    operation: EQUALS
+                    subject: $verkorte_termijn_tweede_lid_van_toepassing
+                    value: true
+                  then: 1
+              default: 4

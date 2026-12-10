@@ -1,0 +1,560 @@
+# Three scoped articles from supplied Bbl; not a complete regulation or legal review.
+$schema: https://raw.githubusercontent.com/NederlandseDigitaleDienst/regelrecht/refs/tags/schema-v0.8.25/schema/v0.8.25/schema.json
+$id: besluit_bouwwerken_leefomgeving
+regulatory_layer: AMVB
+publication_date: '2023-11-27'
+valid_from: '2026-09-24'
+bwb_id: BWBR0041297
+url: https://wetten.overheid.nl/BWBR0041297/2026-09-24
+articles:
+- number: '2.25'
+  text: 'Het verbod, bedoeld in [artikel 5.1, tweede lid, van de wet][ref1], om zonder omgevingsvergunning een
+
+    bouwactiviteit te verrichten, geldt voor een bouwactiviteit, voor zover die betrekking heeft op een gebouw of ander
+
+    bouwwerk met een dak en dat gebouw of andere bouwwerk:
+
+
+    a. niet op de grond staat;
+
+
+    b. hoger is dan 5 m;
+
+
+    c. bij meer dan een bouwlaag, is voorzien van een verblijfsgebied op de tweede bouwlaag of hoger;
+
+
+    d. is voorzien van een dakterras, balkon of andere niet op de grond gelegen buitenruimte;
+
+
+    e. als gevolg van de bouwactiviteit een hoofdgebouw wordt; of
+
+
+    f. een bouwwerk is waaroverheen een weg, spoorweg of waterweg loopt.
+
+
+
+    [ref1]: https://wetten.overheid.nl/BWBR0037885#Artikel5.1'
+  url: https://wetten.overheid.nl/BWBR0041297/2026-09-24#Artikel2.25
+  references:
+  - id: ref1
+    bwb_id: BWBR0037885
+    artikel: '5.1'
+  machine_readable:
+    execution:
+      produces:
+        legal_character: INFORMATIEF
+        decision_type: GEEN_BESLUIT
+      parameters:
+      - name: bouwactiviteit_met_dak
+        type: boolean
+        required: false
+        description: 'Bevestigde kwalificatie: beoogde bouwactiviteit betreft een gebouw of ander bouwwerk met dak.'
+      - name: niet_op_grond
+        type: boolean
+        required: false
+        description: Criterium a; juiste afbakening en meetwijze vooraf vastgesteld.
+      - name: hoogte_m
+        type: number
+        required: false
+        description: Criterium b; hoogte volgens toepasselijke meetmethode vanaf grond, niet toegevoegde verdiepinghoogte.
+      - name: verblijfsgebied_tweede_of_hoger
+        type: boolean
+        required: false
+        description: Criterium c; meer dan één bouwlaag en verblijfsgebied op tweede of hogere bouwlaag, als geheel vastgesteld.
+      - name: niet_grondgebonden_buitenruimte
+        type: boolean
+        required: false
+        description: Criterium d; dakterras, balkon of andere buitenruimte niet op de grond.
+      - name: wordt_hoofdgebouw
+        type: boolean
+        required: false
+        description: Criterium e; gevolg van de bouwactiviteit is een hoofdgebouw.
+      - name: weg_spoor_water_over_bouwwerk
+        type: boolean
+        required: false
+        description: Criterium f; weg, spoorweg of waterweg loopt over bouwwerk.
+      output:
+      - name: bbl_225_aanwijzingscriterium_met_dak
+        type: boolean
+        description: Of het bevestigde dakbouwwerk ten minste één criterium van art. 2.25 vervult; geen oordeel over uitzonderingen
+          of andere activiteiten.
+      actions:
+      - output: bbl_225_aanwijzingscriterium_met_dak
+        value:
+          operation: AND
+          conditions:
+          - operation: EQUALS
+            subject: $bouwactiviteit_met_dak
+            value: true
+          - operation: OR
+            conditions:
+            - operation: EQUALS
+              subject: $niet_op_grond
+              value: true
+            - operation: GREATER_THAN
+              subject: $hoogte_m
+              value: 5
+            - operation: EQUALS
+              subject: $verblijfsgebied_tweede_of_hoger
+              value: true
+            - operation: EQUALS
+              subject: $niet_grondgebonden_buitenruimte
+              value: true
+            - operation: EQUALS
+              subject: $wordt_hoofdgebouw
+              value: true
+            - operation: EQUALS
+              subject: $weg_spoor_water_over_bouwwerk
+              value: true
+- number: '2.27'
+  text: '1 In afwijking van de [artikelen 2.25][ref1] en [2.26][ref2] geldt het verbod, bedoeld in
+
+    [artikel 5.1, tweede lid, van de wet][ref3], om zonder omgevingsvergunning een bouwactiviteit te verrichten niet
+
+    voor de in die artikelen aangewezen bouwactiviteiten als die betrekking hebben op:
+
+
+    a. een bouwwerk dat valt onder gevolgklasse 1 als bedoeld in [artikel 2.17][ref4]; of
+
+
+    b. het gedeeltelijk vernieuwen, veranderen of vergroten van een bouwwerk waarbij de volgende onderdelen niet
+
+    wijzigen:
+
+
+    1°. de draagconstructie;
+
+
+    2°. de indeling in brandcompartimenten, subbrandcompartimenten of beschermde subbrandcompartimenten; en
+
+
+    3°. de isolatie van de gevel, of een gevelpaneel, anders dan isolatie in een bestaande spouw met instandhouding van
+
+    het bestaande buitengevelblad.
+
+
+    2 In afwijking van de [artikelen 2.25][ref5] en [2.26][ref6] en ongeacht of een uitzondering als bedoeld in het
+
+    eerste lid van toepassing is, geldt het verbod, bedoeld in [artikel 5.1, tweede lid, van de wet][ref7], om zonder
+
+    omgevingsvergunning een bouwactiviteit te verrichten ook niet voor een bouwactiviteit die betrekking heeft op een
+
+    van de volgende bouwwerken:
+
+
+    a. een dakkapel;
+
+
+    b. een dakraam, daklicht, lichtstraat of soortgelijke daglichtvoorziening in een dak;
+
+
+    c. een kozijn, kozijninvulling of boeideel, of stucwerk;
+
+
+    d. een gevelpaneel, of na-isolatie van de gevel, aan een bouwwerk als dat geen vloer heeft met een verblijfsgebied
+
+    op een hoogte van meer dan 13 m;
+
+
+    e. een vlaggenmast die niet hoger is dan 6 m;
+
+
+    f. een magazijnstelling die:
+
+
+    1°. niet hoger is dan 8,5 m;
+
+
+    2°. alleen steunt op de vloer van het gebouw waarin zij wordt geplaatst; en
+
+
+    3°. niet is voorzien van een verdiepingsvloer of loopbrug;
+
+
+    g. een op de grond staand zwembad, bubbelbad of soortgelijke voorziening of een vijver;
+
+
+    h. een antenne-installatie met bijbehorend opstelpunt ten behoeve van de C2000-infrastructuur voor de mobiele
+
+    communicatie door hulpverleningsdiensten;
+
+
+    i. een bouwwerk, geen gebouw zijnde, voor een infrastructurele of openbare voorziening, als het gaat om een van de
+
+    volgende bouwwerken:
+
+
+    1°. een bouwwerk voor het weren van voorwerpen die de veiligheid van het weg-, spoorweg-, water- of luchtverkeer in
+
+    gevaar kunnen brengen;
+
+
+    2°. een bouwwerk voor de beveiliging van een weg, spoor- of waterweg of een spoorweg- of luchtvaartterrein;
+
+
+    3°. een bouwwerk voor de verkeersregeling, verkeersgeleiding, handhaving van de verkeersregels, wegaanduiding, het
+
+    opladen van accu’s van voertuigen, verlichting of tolheffing;
+
+
+    4°. een bouwwerk voor het verschaffen van toegang tot het openbaar vervoer of openbaar vervoersgebouwen;
+
+
+    5°. een bouwwerk voor het overbruggen van hoogtes door personen met een handicap in en nabij openbaar
+
+    vervoersgebouwen of perrons;
+
+
+    6°. een bovenleiding met de bijbehorende draagconstructie of seinpalen;
+
+
+    7°. een ondergronds buis- of leidingstelsel, met inbegrip van een ondergrondse faunapassage;
+
+
+    8°. een container voor het inzamelen van huishoudelijke afvalstoffen als bedoeld in
+
+    [artikel 1.1, eerste lid, van de Wet milieubeheer][ref8] die:
+
+
+    i. niet hoger is dan 2 m; en
+
+
+    ii. als bovengronds geplaatst: een oppervlakte heeft van niet meer dan 4 m2;
+
+
+    9°. een elektronische sirene voor het waarschuwen van de bevolking bij calamiteiten of de dreiging daarvan, met
+
+    inbegrip van de daarbij behorende bevestigingsconstructie;
+
+
+    10°. straatmeubilair; of
+
+
+    11°. meubilair in openbaar vervoersgebouwen of op perrons;
+
+
+    j. een bouwkeet, bouwbord, steiger, heistelling, hijskraan, damwand, terreininrichting of andere
+
+    hulpconstructie die functioneel is voor bouw-, onderhouds- of sloopwerkzaamheden, tijdelijke werkzaamheden
+
+    in de grond-, weg- of waterbouw of werkzaamheden met een verplaatsbaar mijnbouwwerk als bedoeld in
+
+    [artikel 3.322, eerste lid, van het Besluit activiteiten leefomgeving][ref9], bij plaatsing op of in de
+
+    onmiddellijke nabijheid van het terrein waarop die werkzaamheden worden verricht;
+
+
+    k. een collector voor warmteopwekking of een paneel voor elektriciteitsopwekking;
+
+
+    l. een zonwering, rolhek, luik of rolluik aan of in een gebouw;
+
+
+    m. een afscheiding tussen balkons of dakterrassen;
+
+
+    n. een bouwwerk voor een nutsvoorziening, de waterhuishouding, het meten van de luchtkwaliteit, het
+
+    telecommunicatieverkeer, het openbaar vervoer of het weg-, spoorweg-, water- of luchtverkeer, dat niet hoger is dan
+
+    5 m.
+
+
+
+    [ref1]: https://wetten.overheid.nl/BWBR0041297#Artikel2.25
+
+    [ref2]: https://wetten.overheid.nl/BWBR0041297#Artikel2.26
+
+    [ref3]: https://wetten.overheid.nl/BWBR0037885#Artikel5.1
+
+    [ref4]: https://wetten.overheid.nl/BWBR0041297#Artikel2.17
+
+    [ref5]: https://wetten.overheid.nl/BWBR0041297#Artikel2.25
+
+    [ref6]: https://wetten.overheid.nl/BWBR0041297#Artikel2.26
+
+    [ref7]: https://wetten.overheid.nl/BWBR0037885#Artikel5.1
+
+    [ref8]: https://wetten.overheid.nl/BWBR0003245#Artikel1.1
+
+    [ref9]: https://wetten.overheid.nl/BWBR0041330#Artikel3.322'
+  url: https://wetten.overheid.nl/BWBR0041297/2026-09-24#Artikel2.27
+  references:
+  - id: ref1
+    bwb_id: BWBR0041297
+    artikel: '2.25'
+    hoofdstuk: '2'
+    paragraaf: 2.3.2
+    afdeling: '2.3'
+  - id: ref2
+    bwb_id: BWBR0041297
+    artikel: '2.26'
+    hoofdstuk: '2'
+    paragraaf: 2.3.2
+    afdeling: '2.3'
+  - id: ref3
+    bwb_id: BWBR0037885
+    artikel: '5.1'
+  - id: ref4
+    bwb_id: BWBR0041297
+    artikel: '2.17'
+    hoofdstuk: '2'
+    afdeling: 2.2a
+  - id: ref5
+    bwb_id: BWBR0041297
+    artikel: '2.25'
+    hoofdstuk: '2'
+    paragraaf: 2.3.2
+    afdeling: '2.3'
+  - id: ref6
+    bwb_id: BWBR0041297
+    artikel: '2.26'
+    hoofdstuk: '2'
+    paragraaf: 2.3.2
+    afdeling: '2.3'
+  - id: ref7
+    bwb_id: BWBR0037885
+    artikel: '5.1'
+  - id: ref8
+    bwb_id: BWBR0003245
+    artikel: '1.1'
+  - id: ref9
+    bwb_id: BWBR0041330
+    artikel: '3.322'
+  machine_readable:
+    execution:
+      produces:
+        legal_character: INFORMATIEF
+        decision_type: GEEN_BESLUIT
+      parameters:
+      - name: gedeeltelijk_vernieuwen_veranderen_vergroten
+        type: boolean
+        required: false
+        description: Bevestigde kwalificatie van de bouwactiviteit volgens lid 1 b.
+      - name: draagconstructie_wijzigt
+        type: boolean
+        required: false
+        description: Wijzigt de draagconstructie?
+      - name: brandcompartimentindeling_wijzigt
+        type: boolean
+        required: false
+        description: Wijzigt indeling in brandcompartimenten, subbrandcompartimenten of beschermde subbrandcompartimenten?
+      - name: gevelisolatie_gevelpaneel_wijzigt_buiten_spouwuitzondering
+        type: boolean
+        required: false
+        description: Wijziging gevelisolatie of gevelpaneel, buiten de specifieke bestaande-spouwuitzondering in deze corpusversie.
+          Bevestigde juridische/technische bevinding.
+      output:
+      - name: bbl_227_lid1b_uitzonderingsvoorwaarden
+        type: boolean
+        description: Of de vier voorwaarden voor uitsluitend lid 1 b zijn gemeld; geen definitieve vergunningvrije conclusie.
+      actions:
+      - output: bbl_227_lid1b_uitzonderingsvoorwaarden
+        value:
+          operation: AND
+          conditions:
+          - operation: EQUALS
+            subject: $gedeeltelijk_vernieuwen_veranderen_vergroten
+            value: true
+          - operation: EQUALS
+            subject: $draagconstructie_wijzigt
+            value: false
+          - operation: EQUALS
+            subject: $brandcompartimentindeling_wijzigt
+            value: false
+          - operation: EQUALS
+            subject: $gevelisolatie_gevelpaneel_wijzigt_buiten_spouwuitzondering
+            value: false
+- number: '7.10'
+  text: '1 Het is verboden een bouwwerk of gedeelte daarvan te slopen als daarbij asbest wordt verwijderd of de hoeveelheid
+
+    sloopafval naar redelijke inschatting meer dan 10 m3 bedraagt, zonder dit ten minste vier weken voor het begin van
+
+    de sloopwerkzaamheden te melden.
+
+
+    2 De in het eerste lid genoemde termijn is ten minste een week als:
+
+
+    a. de sloopwerkzaamheden in het kader van reparatie- of mutatieonderhoudswerkzaamheden worden verricht aan een
+
+    asbesthoudende toepassing en handhaving van de termijn tot onnodige leegstand zou leiden of het gebruiksgenot van
+
+    het bouwwerk ernstig zou belemmeren; of
+
+
+    b. de sloopwerkzaamheden bestaan uit het anders dan in de uitoefening van een beroep of bedrijf in zijn geheel
+
+    verwijderen van geschroefde, asbesthoudende platen waarin de asbestvezels hechtgebonden zijn, anders dan dakleien,
+
+    of van asbesthoudende vloertegels of niet-gelijmde, asbesthoudende vloerbedekking, uit een woonfunctie of
+
+    nevengebruiksfunctie daarvan, voor zover die woonfunctie of die nevengebruiksfunctie niet in het kader van een
+
+    beroep of bedrijf wordt gebruikt of bedoeld is voor gebruik in dat kader en de oppervlakte van de te verwijderen
+
+    asbesthoudende platen, vloertegels of vloerbedekking in totaal ten hoogste 35 m2 bedraagt.
+
+
+    3 Als dit naar het oordeel van het bevoegd gezag nodig is, kan worden afgeweken van de in het eerste en tweede lid
+
+    genoemde termijnen.
+
+
+    4 Het eerste lid is niet van toepassing op het:
+
+
+    a. slopen van een seizoensgebonden bouwwerk;
+
+
+    b. slopen op grond van een maatwerkvoorschrift als bedoeld in [artikel 3.6][ref1], of van een besluit tot oplegging
+
+    van een last onder bestuursdwang of last onder dwangsom; en
+
+
+    c. slopen dat alleen bestaat uit het in de uitoefening van een beroep of bedrijf:
+
+
+    1°. geheel of gedeeltelijk verwijderen van asbesthoudende waterleidingbuizen, gasleidingbuizen, rioolleidingbuizen,
+
+    telecombuizen en mantelbuizen, voor zover deze deel uitmaken van een ondergronds openbaar water-, gas-, elektra-,
+
+    riool- of telecomleidingnet;
+
+
+    2°. geheel of gedeeltelijk verwijderen van asbesthoudende geklemde vloerplaten onder een verwarmingstoestel;
+
+
+    3°. als een geheel verwijderen van asbesthoudende verwarmingstoestellen;
+
+
+    4°. geheel of gedeeltelijk verwijderen van asbesthoudende beglazingskit dat is verwerkt in de constructie van een
+
+    kas;
+
+
+    5°. geheel of gedeeltelijk verwijderen van asbesthoudende rem- en frictiematerialen;
+
+
+    6°. geheel of gedeeltelijk verwijderen van asbesthoudende pakkingen uit:
+
+
+    i. een verbrandingsmotor;
+
+
+    ii. een verwarmingstoestel met een nominaal vermogen dat lager is dan 2.250 kW; of
+
+
+    iii. een procesinstallatie of onderdelen van een procesinstallatie, inclusief aan- en afvoerende leidingen; en
+
+
+    7°. geheel of gedeeltelijk verwijderen van gas- en elektrotechnische componenten die aanwezig zijn
+
+    in een distributiesysteem, bedoeld in [artikel 1.1 van de Energiewet][ref2], door of vanwege een
+
+    distributiesysteembeheerder, bedoeld in artikel 1.1 van die wet.
+
+
+    5 Een sloopmelding kan betrekking hebben op meerdere bouwwerken op hetzelfde terrein of op met elkaar samenhangende
+
+    terreinen.
+
+
+
+    [ref1]: https://wetten.overheid.nl/BWBR0041297#Artikel3.6
+
+    [ref2]: https://wetten.overheid.nl/BWBR0050714#Artikel1.1'
+  url: https://wetten.overheid.nl/BWBR0041297/2026-09-24#Artikel7.10
+  references:
+  - id: ref1
+    bwb_id: BWBR0041297
+    artikel: '3.6'
+    hoofdstuk: '3'
+    afdeling: '3.1'
+  - id: ref2
+    bwb_id: BWBR0050714
+    artikel: '1.1'
+  machine_readable:
+    open_terms:
+    - id: bevoegd_gezag_wijkt_af_van_termijn
+      type: boolean
+      required: false
+      decided_per_case_by: het bevoegd gezag (artikel 7.10, derde lid)
+      legal_basis: artikel 7.10, derde lid, Besluit bouwwerken leefomgeving
+      description: Of het bevoegd gezag het in dit geval nodig oordeelt af te wijken van de termijnen van het eerste en tweede
+        lid.
+      default:
+        actions:
+        - output: bevoegd_gezag_wijkt_af_van_termijn
+          value: false
+    - id: afwijkende_meldtermijn_weken
+      type: number
+      required: false
+      decided_per_case_by: het bevoegd gezag (artikel 7.10, derde lid)
+      legal_basis: artikel 7.10, derde lid, Besluit bouwwerken leefomgeving
+      description: De termijn in weken die het bevoegd gezag in dit geval stelt als het afwijkt.
+    execution:
+      produces:
+        legal_character: INFORMATIEF
+        decision_type: GEEN_BESLUIT
+      parameters:
+      - name: asbest_wordt_verwijderd
+        type: boolean
+        required: false
+        description: Of bij het slopen asbest wordt verwijderd (lid 1).
+      - name: sloopafval_m3
+        type: number
+        required: false
+        description: De hoeveelheid sloopafval naar redelijke inschatting, in m3 (lid 1).
+      - name: uitzondering_vierde_lid_van_toepassing
+        type: boolean
+        required: false
+        description: Of het slopen onder een van de uitzonderingen van lid 4, onder a tot en met c, valt.
+      - name: verkorte_termijn_tweede_lid_van_toepassing
+        type: boolean
+        required: false
+        description: Of een van de gevallen van lid 2, onder a of b, zich voordoet.
+      output:
+      - name: sloopmelding_vereist
+        type: boolean
+        description: Of het slopen vooraf gemeld moet worden (lid 1 en 4).
+      - name: minimale_meldtermijn_weken
+        type: number
+        nullable: true
+        description: Hoeveel weken voor het begin van de sloopwerkzaamheden de melding ten minste gedaan moet zijn (lid 1,
+          2 en 3).
+      actions:
+      - output: sloopmelding_vereist
+        value:
+          operation: AND
+          conditions:
+          - operation: OR
+            conditions:
+            - operation: EQUALS
+              subject: $asbest_wordt_verwijderd
+              value: true
+            - operation: GREATER_THAN
+              subject: $sloopafval_m3
+              value: 10
+          - operation: NOT
+            value:
+              operation: EQUALS
+              subject: $uitzondering_vierde_lid_van_toepassing
+              value: true
+      - output: minimale_meldtermijn_weken
+        value:
+          operation: IF
+          cases:
+          - when:
+              operation: EQUALS
+              subject: $bevoegd_gezag_wijkt_af_van_termijn
+              value: true
+            then: $afwijkende_meldtermijn_weken
+          - when:
+              operation: EQUALS
+              subject: $verkorte_termijn_tweede_lid_van_toepassing
+              value: true
+            then: 1
+          default: 4
+name: Besluit bouwwerken leefomgeving — optoppen (3 artikelen)

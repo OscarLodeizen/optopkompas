@@ -1,0 +1,94 @@
+{
+  "corpus": "d68608b 2026-12-02",
+  "laws": {
+    "omgevingswet": {
+      "short": "Ow",
+      "bwb": "BWBR0037885",
+      "version": "2026-07-01",
+      "url": "https://wetten.overheid.nl/BWBR0037885/2026-07-01",
+      "articles": 720
+    },
+    "omgevingsbesluit": {
+      "short": "Ob",
+      "bwb": "BWBR0041278",
+      "version": "2026-10-01",
+      "url": "https://wetten.overheid.nl/BWBR0041278/2026-10-01",
+      "articles": 316
+    },
+    "besluit_bouwwerken_leefomgeving": {
+      "short": "Bbl",
+      "bwb": "BWBR0041297",
+      "version": "2026-09-24",
+      "url": "https://wetten.overheid.nl/BWBR0041297/2026-09-24",
+      "articles": 600
+    },
+    "besluit_kwaliteit_leefomgeving": {
+      "short": "Bkl",
+      "bwb": "BWBR0041313",
+      "version": "2026-10-01",
+      "url": "https://wetten.overheid.nl/BWBR0041313/2026-10-01",
+      "articles": 765
+    },
+    "besluit_activiteiten_leefomgeving": {
+      "short": "Bal",
+      "bwb": "BWBR0041330",
+      "version": "2026-11-20",
+      "url": "https://wetten.overheid.nl/BWBR0041330/2026-11-20",
+      "articles": 2485
+    },
+    "omgevingsregeling": {
+      "short": "Or",
+      "bwb": "BWBR0045528",
+      "version": "2026-05-29",
+      "url": "https://wetten.overheid.nl/BWBR0045528/2026-05-29",
+      "articles": 861
+    },
+    "burgerlijk_wetboek_boek_5": {
+      "short": "BW 5",
+      "bwb": "BWBR0005288",
+      "version": "2024-01-01",
+      "url": "https://wetten.overheid.nl/BWBR0005288/2024-01-01",
+      "articles": 150
+    },
+    "erfgoedwet": {
+      "short": "Erfgoedwet",
+      "bwb": "BWBR0037521",
+      "version": "2026-01-01",
+      "url": "https://wetten.overheid.nl/BWBR0037521/2026-01-01",
+      "articles": 110
+    },
+    "wet_kwaliteitsborging_voor_het_bouwen": {
+      "short": "Wkb",
+      "bwb": "BWBR0042732",
+      "version": "2024-01-01",
+      "url": "https://wetten.overheid.nl/BWBR0042732/2024-01-01",
+      "articles": 2
+    }
+  },
+  "nodes": [
+    {
+      "id": "besluit_bouwwerken_leefomgeving:2.25",
+      "kind": "seed",
+      "law": "besluit_bouwwerken_leefomgeving",
+      "label": "Bbl 2.25",
+      "topic": "Technical building permit",
+      "source": "B25",
+      "url": "https://wetten.overheid.nl/BWBR0041297/2026-09-24#Artikel2.25",
+      "text": "Het verbod, bedoeld in artikel 5.1, tweede lid, van de wet, om zonder omgevingsvergunning een\nbouwactiviteit te verrichten, geldt voor een bouwactiviteit, voor zover die betrekking heeft op een gebouw of ander\nbouwwerk met een dak en dat gebouw of andere bouwwerk:\n\na. niet op de grond staat;\n\nb. hoger is dan 5 m;\n\nc. bij meer dan een bouwlaag, is voorzien van een verblijfsgebied op de tweede bouwlaag of hoger;\n\nd. is voorzien van een dakterras, balkon of andere niet op de grond gelegen buitenruimte;\n\ne. als gevolg van de bouwactiviteit een hoofdgebouw wordt; of\n\nf. een bouwwerk is waaroverheen een weg, spoorweg of waterweg loopt.",
+      "refers_to": 1,
+      "referred_by": 5
+    },
+    {
+      "id": "besluit_bouwwerken_leefomgeving:2.27",
+      "kind": "seed",
+      "law": "besluit_bouwwerken_leefomgeving",
+      "label": "Bbl 2.27",
+      "topic": "Exceptions to the technical permit",
+      "source": "B27",
+      "url": "https://wetten.overheid.nl/BWBR0041297/2026-09-24#Artikel2.27",
+      "text": "1 In afwijking van de artikelen 2.25 en 2.26 geldt het verbod, bedoeld in\nartikel 5.1, tweede lid, van de wet, om zonder omgevingsvergunning een bouwactiviteit te verrichten niet\nvoor de in die artikelen aangewezen bouwactiviteiten als die betrekking hebben op:\n\na. een bouwwerk dat valt onder gevolgklasse 1 als bedoeld in artikel 2.17; of\n\nb. het gedeeltelijk vernieuwen, veranderen of vergroten van een bouwwerk waarbij de volgende onderdelen niet\nwijzigen:\n\n1°. de draagconstructie;\n\n2°. de indeling in brandcompartimenten, subbrandcompartimenten of beschermde subbrandcompartimenten; en\n\n3°. de isolatie van de gevel, of een gevelpaneel, anders dan isolatie in een bestaande spouw met instandhouding van\nhet bestaande buitengevelblad.\n\n2 In afwijking van de artikelen 2.25 en 2.26 en ongeacht of een uitzondering als bedoeld in het\neerste lid van toepassing is, geldt het verbod, bedoeld in ...",
+      "refers_to": 5,
+      "referred_by": 2
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+# DRAFT overlay, not a standalone law and not upstream-schema-validated.
+law: besluit_bouwwerken_leefomgeving
+version: '2026-09-24'
+article: '2.27'
+url: https://wetten.overheid.nl/BWBR0041297/2026-09-24#Artikel2.27
+verified: false
+scope: ALLEEN art. 2.27 lid 1 b van de corpusversie 2026-09-24. Lid 1 a (gevolgklasse 1), lid 2 en andere regels
+  niet gemodelleerd. Latere wijzigingen van gevelisolatiecriteria controleren. Een false-uitkomst zegt niet dat een vergunning vereist is.
+machine_readable:
+  execution:
+    produces:
+      legal_character: INFORMATIEF
+      decision_type: GEEN_BESLUIT
+    parameters:
+    - name: gedeeltelijk_vernieuwen_veranderen_vergroten
+      type: boolean
+      required: false
+      description: Bevestigde kwalificatie van de bouwactiviteit volgens lid 1 b.
+    - name: draagconstructie_wijzigt
+      type: boolean
+      required: false
+      description: Wijzigt de draagconstructie?
+    - name: brandcompartimentindeling_wijzigt
+      type: boolean
+      required: false
+      description: Wijzigt indeling in brandcompartimenten, subbrandcompartimenten of beschermde subbrandcompartimenten?
+    - name: gevelisolatie_gevelpaneel_wijzigt_buiten_spouwuitzondering
+      type: boolean
+      required: false
+      description: Wijziging gevelisolatie of gevelpaneel, buiten de specifieke bestaande-spouwuitzondering in deze
+        corpusversie. Bevestigde juridische/technische bevinding.
+    output:
+    - name: bbl_227_lid1b_uitzonderingsvoorwaarden
+      type: boolean
+      description: Of de vier voorwaarden voor uitsluitend lid 1 b zijn gemeld; geen definitieve vergunningvrije
+        conclusie.
+    actions:
+    - output: bbl_227_lid1b_uitzonderingsvoorwaarden
+      value:
+        operation: AND
+        conditions:
+        - operation: EQUALS
+          subject: $gedeeltelijk_vernieuwen_veranderen_vergroten
+          value: true
+        - operation: EQUALS
+          subject: $draagconstructie_wijzigt
+          value: false
+        - operation: EQUALS
+          subject: $brandcompartimentindeling_wijzigt
+          value: false
+        - operation: EQUALS
+          subject: $gevelisolatie_gevelpaneel_wijzigt_buiten_spouwuitzondering
+          value: false

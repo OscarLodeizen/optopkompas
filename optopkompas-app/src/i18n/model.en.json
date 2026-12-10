@@ -1,0 +1,379 @@
+{
+  "nodes": {
+    "housing": {
+      "title": "Extra dwellings",
+      "description": "Optopping (adding storeys) can contribute to housing construction. This policy goal does not give a right to a permit."
+    },
+    "kader": {
+      "title": "Kader Optoppen",
+      "description": "Guidance for new dwelling units via a BOPA (permit to deviate from the omgevingsplan) on a flat-roofed residential complex, at most two storeys, outside the designated heritage areas. No direct legal effect; being outside the framework does not mean prohibited."
+    },
+    "technical": {
+      "title": "Technical building activity",
+      "description": "Separate permit or notification route; articles 2.25–2.27 must be assessed together."
+    },
+    "designation": {
+      "title": "Designation Bbl 2.25",
+      "description": "Draft partial result: roof route and designation criteria a–f. No final conclusion on whether a permit is required."
+    },
+    "exception": {
+      "title": "Exception Bbl 2.27 lid 1 b",
+      "description": "Draft partial result for art. 2.25. Other exceptions and art. 2.26 remain separately open."
+    },
+    "structure": {
+      "title": "Structural safety",
+      "description": "A calculation must be assessed on its content; its existence is not proof of compliance."
+    },
+    "spatial": {
+      "title": "Omgevingsplan activity",
+      "description": "Separate spatial route; check the scope and the exceptions."
+    },
+    "height": {
+      "title": "Local building height",
+      "description": "Location-specific height is not one uniform number. The map uses a reported finding, not its own legal test."
+    },
+    "bopa": {
+      "title": "Out-of-plan route / ETFAL",
+      "description": "If a conflict is established: investigate options within the plan and, if needed, a BOPA or plan change. ETFAL and other instruction rules are not calculated."
+    },
+    "parking": {
+      "title": "Car parking requirement",
+      "description": "A reported shortfall after applying the right standard, exemptions, area-specific arrangement and discounts; the map does not calculate parking spaces."
+    },
+    "parking_deviation": {
+      "title": "Deviation from car parking requirement",
+      "description": "Article 17 can allow room under conditions. A justification and the effects on street parking are needed. No automatic deviation."
+    },
+    "welstand": {
+      "title": "Welstand (aesthetic review)",
+      "description": "Appearance and placement need assessment; art. 6.36 lid 2 contains exceptions."
+    },
+    "demolition": {
+      "title": "Demolition notification",
+      "description": "Draft result from Bbl 7.10 lid 1–5: whether a demolition notification is needed. No judgment on the notification itself."
+    },
+    "schedule": {
+      "title": "Notification period and planning",
+      "description": "The normal period or the shortened period; a deviation under lid 3 is for the competent authority. Only shown when a notification is required."
+    },
+    "vve": {
+      "title": "Apartment rights (appartementsrechten)",
+      "description": "Private-law decision-making and a possible change to the deed of division; not a replacement for a permit."
+    },
+    "heritage": {
+      "title": "National monument (rijksmonument)",
+      "description": "Additional assessment for a national monument; applicable exceptions are not modelled."
+    },
+    "ecology": {
+      "title": "Protected species",
+      "description": "Ecological research and a possible separate route; the map does not determine any harm."
+    },
+    "neighbours": {
+      "title": "Neighbours' interests",
+      "description": "Private-law nuisance/privacy and spatial assessment are separate questions."
+    },
+    "parking_justification": {
+      "title": "Parking deviation justification",
+      "description": "Article 17 paragraph 2: availability of the justification, including effects on on-street parking; not substantive approval."
+    }
+  },
+  "regimes": {
+    "Beleid": "Policy",
+    "Techniek": "Technical",
+    "Ruimtelijk": "Spatial",
+    "Parkeren": "Parking",
+    "Sloop": "Demolition",
+    "Eigendom": "Ownership",
+    "Erfgoed en natuur": "Heritage and nature"
+  },
+  "relations": {
+    "r01": {
+      "reason": "The housing goal can be at odds with an established local height exceedance."
+    },
+    "r02": {
+      "reason": "If there is a conflict, the applicable deviation route must be investigated; this is not an automatic right to a BOPA."
+    },
+    "r15": {
+      "reason": "Only the BOPA projects described in §2.2 fall within the guidance. A participation report and an area-specific two-pager are requested there. Other projects follow a different procedure."
+    },
+    "r03": {
+      "reason": "More dwellings and an established parking shortfall can raise different interests."
+    },
+    "r04": {
+      "reason": "Art. 17 lid 1 b: reported conditions decide whether the deviation route is investigated. Lid 2 requires a justification of the impossibility and of street parking pressure. Only the competent authority decides whether and to what extent."
+    },
+    "r05": {
+      "reason": "Two separate assessment routes; the outcome of one does not decide the other."
+    },
+    "r06": {
+      "reason": "A technical assessment of the content requires structural justification; availability is not approval."
+    },
+    "r07": {
+      "reason": "If the engine indicates a notification duty, the period becomes relevant. Without a result, the relation remains possible."
+    },
+    "r08": {
+      "reason": "A public housing goal can clash with missing private consent."
+    },
+    "r09": {
+      "reason": "A concrete welstand objection can lead to an adjustment or assessment."
+    },
+    "r10": {
+      "reason": "Heritage and welstand interests can support each other; the assessment frameworks remain separate."
+    },
+    "r11": {
+      "reason": "An established possible effect on protected species requires research, separately from the housing goal."
+    },
+    "r12": {
+      "reason": "Neighbours' interests can also be relevant in the spatial weighing of interests; public law and private law remain separate."
+    },
+    "r13": {
+      "reason": "The roof route is one part of the technical assessment; other routes remain open."
+    },
+    "r14": {
+      "reason": "Where a designation under art. 2.25 applies, the exception must also be assessed. This is only lid 1 b, not a complete exemption."
+    },
+    "r16": {
+      "reason": "The deviation route requires a justification including impacts on on-street parking. Substantive assessment remains open."
+    },
+    "r17": {
+      "reason": "Art. 6.36 lid 1: the permit of art. 6.27 is only granted if appearance and placement do not conflict with reasonable requirements of welstand (building aesthetics). So welstand is a test inside the omgevingsplan activity."
+    }
+  },
+  "facts": {
+    "demolition": {
+      "label": "Is part of the structure being demolished?",
+      "help": ""
+    },
+    "asbest_wordt_verwijderd": {
+      "label": "Is asbestos being removed during demolition?",
+      "help": "Leave as unknown if no survey is available."
+    },
+    "sloopafval_m3": {
+      "label": "Estimated amount of demolition waste (m³)",
+      "help": "Non-negative; 10 m³ is not more than 10 m³."
+    },
+    "uitzondering_vierde_lid_van_toepassing": {
+      "label": "Has an exception under Bbl 7.10 lid 4 been established?",
+      "help": "Only fill in after assessing the grounds for exception; no guessing."
+    },
+    "verkorte_termijn_tweede_lid_van_toepassing": {
+      "label": "Has a case under Bbl 7.10 lid 2 been established?",
+      "help": "For example after checking the specific maintenance or private asbestos cases."
+    },
+    "height_conflict": {
+      "label": "Has an exceedance of the applicable local building height been established?",
+      "help": "Use the rules on the map and the applicable measurement method; there is no general Rotterdam height."
+    },
+    "other_plan_conflict": {
+      "label": "Has another conflict with the omgevingsplan been established?",
+      "help": "For example function or building envelope. This is a reported finding, not a test by the map."
+    },
+    "parking_policy_applies": {
+      "label": "Does the 2025 parking policy rule apply, with a remaining car parking requirement?",
+      "help": "Check art. 2, 4 (small projects), 5 lid 3 (own area arrangement) and 23 (transitional law). No own standard calculation."
+    },
+    "residential_optopping": {
+      "label": "Is it a residential development with new storeys on an existing building?",
+      "help": ""
+    },
+    "new_dwellings": {
+      "label": "Are new dwelling units being created on the existing roof?",
+      "help": "Extending a single existing dwelling falls outside Kader Optoppen."
+    },
+    "flat_roof_complex": {
+      "label": "Is it a residential complex with a flat roof?",
+      "help": ""
+    },
+    "max_two_storeys": {
+      "label": "Are one or two new storeys being added?",
+      "help": "Three or more: a different procedure, not automatically prohibited."
+    },
+    "bopa_confirmed": {
+      "label": "Has the BOPA route been established for this initiative?",
+      "help": "Not every conflict means a BOPA; first investigate options within the plan."
+    },
+    "other_kader_heritage": {
+      "label": "Is it a protected cityscape, municipal monument or post-war reconstruction (wederopbouw) focus area?",
+      "help": ""
+    },
+    "parking_shortfall": {
+      "label": "Has a shortfall against the applicable car parking requirement been established?",
+      "help": ""
+    },
+    "discounts_insufficient": {
+      "label": "Are the discounts of art. 10–12 insufficient?",
+      "help": ""
+    },
+    "onsite_impossible": {
+      "label": "Is solving it on the own site not possible?",
+      "help": ""
+    },
+    "alternative_impossible": {
+      "label": "Is an alternative car parking facility not possible?",
+      "help": ""
+    },
+    "parking_justification": {
+      "label": "Is a justification including street parking pressure available?",
+      "help": "Article 17 lid 2. The competent authority assesses the content."
+    },
+    "structural_evidence": {
+      "label": "Is a structural justification available?",
+      "help": "Available does not mean approved."
+    },
+    "bouwactiviteit_met_dak": {
+      "label": "Is the intended building activity qualified as a structure with a roof?",
+      "help": "Have the delimitation confirmed for renovations; not a test of art. 2.26."
+    },
+    "niet_op_grond": {
+      "label": "Has criterion a (not standing on the ground) been established?",
+      "help": ""
+    },
+    "hoogte_m": {
+      "label": "Height of the relevant building activity (m)",
+      "help": "Correct delimitation and measurement method from ground level required; not only the height of the added storey."
+    },
+    "verblijfsgebied_tweede_of_hoger": {
+      "label": "Has criterion c (living area on the second or a higher storey) been established?",
+      "help": ""
+    },
+    "niet_grondgebonden_buitenruimte": {
+      "label": "Has criterion d (outdoor space not on the ground) been established?",
+      "help": ""
+    },
+    "wordt_hoofdgebouw": {
+      "label": "Does the building activity make the structure a main building (e)?",
+      "help": ""
+    },
+    "weg_spoor_water_over_bouwwerk": {
+      "label": "Does a road, railway or waterway run over the structure (f)?",
+      "help": ""
+    },
+    "gedeeltelijk_vernieuwen_veranderen_vergroten": {
+      "label": "Is the activity qualified as partially renewing, altering or enlarging?",
+      "help": ""
+    },
+    "draagconstructie_wijzigt": {
+      "label": "Does the load-bearing structure change?",
+      "help": ""
+    },
+    "brandcompartimentindeling_wijzigt": {
+      "label": "Does the division into fire compartments, sub-fire compartments or protected sub-fire compartments change?",
+      "help": ""
+    },
+    "gevelisolatie_gevelpaneel_wijzigt_buiten_spouwuitzondering": {
+      "label": "Does facade insulation or a facade panel change outside the cavity exception?",
+      "help": "Finding based on corpus version 2026-09-24; check more recent legal changes and correct applicability."
+    },
+    "welstand_issue": {
+      "label": "Has a possible welstand objection been established?",
+      "help": ""
+    },
+    "vve": {
+      "label": "Is the building divided into apartment rights (appartementsrechten)?",
+      "help": ""
+    },
+    "vve_consent": {
+      "label": "Has the required private-law consent been established?",
+      "help": "This is not municipal consent."
+    },
+    "national_monument": {
+      "label": "Is the building a national monument (rijksmonument)?",
+      "help": ""
+    },
+    "ecology_risk": {
+      "label": "Has possible harm to protected species been established?",
+      "help": ""
+    },
+    "neighbour_issue": {
+      "label": "Has a possible effect on light, privacy or nuisance for neighbours been established?",
+      "help": ""
+    }
+  },
+  "scenarios": {
+    "overlap": {
+      "label": "A · Six dwellings, multiple bottlenecks",
+      "description": "Fictional plan; the height and parking shortfall are reported findings."
+    },
+    "boundary": {
+      "label": "B · Within height, exactly 10 m³",
+      "description": "Fictional plan; exactly at the demolition waste limit, no established parking conflict."
+    },
+    "unknown": {
+      "label": "C · Incomplete plan",
+      "description": "Fictional plan; unknown facts stay visible."
+    },
+    "heritage": {
+      "label": "D · Heritage and asbestos",
+      "description": "Fictional plan; asbestos and heritage, parking route still unknown."
+    },
+    "empty": {
+      "label": "E · New plan",
+      "description": "Start with no facts filled in."
+    }
+  },
+  "actors": {
+    "bevoegd_gezag": {
+      "name": "Competent authority (bevoegd gezag)",
+      "short": "authority",
+      "the": "the competent authority"
+    },
+    "adviescommissie": {
+      "name": "Municipal advisory committee",
+      "short": "advisory committee",
+      "the": "the municipal advisory committee"
+    },
+    "eigenaars": {
+      "name": "Owners (owners' association)",
+      "short": "owners",
+      "the": "the owners"
+    },
+    "civiele_rechter": {
+      "name": "Civil court",
+      "short": "court",
+      "the": "the civil court"
+    },
+    "gemeenteraad": {
+      "name": "Municipal council",
+      "short": "council",
+      "the": "the municipal council"
+    }
+  },
+  "judgements": {
+    "welstand": {
+      "note": "The criteria themselves are in the Welstandsnota Rotterdam 2025, which is not included here. Art. 6.36 lid 2 holds exceptions to this test. The quotes from the Kader Optoppen only apply to plans inside that framework; the Kader is guidance without rights or duties of its own.",
+      "adviser_note": "The committee is in any case an adviser in cases designated by the municipal council or when the municipal executive sees reason to ask (Omgevingswet art. 16.15a under c). Whether Rotterdam designated welstand is not in the sources here.",
+      "asks": {
+        "w_ondergeschikt": "Is your optopping subordinate to the existing building and designed together with it?",
+        "w_aansluiting": "Does the shape of your optopping fit the existing building and its surroundings?",
+        "w_materiaal": "Do material, colour and detailing follow the design idea consistently?",
+        "w_ensemble": "If your building is part of an ensemble that already has a roof extension: does your design follow that first one?",
+        "w_criteria": "Has the design been checked against the fixed criteria and the area criteria of the Welstandsnota?"
+      },
+      "assumes": "The competent authority tests against reasonable requirements of welstand and applies the criteria of the Welstandsnota Rotterdam 2025 in the usual way."
+    },
+    "bopa": {
+      "note": "The quotes from the Kader Optoppen only apply to plans inside that framework; the Kader is guidance without rights or duties of its own.",
+      "asks": {
+        "b_bezonning": "Does your plan meet the Afwegingskader bezonning (sunlight assessment framework)?",
+        "b_participatie": "Did you consult the neighbourhood, and is there a participation report?",
+        "b_twopager": "Has the area-specific two-pager been written?"
+      },
+      "adviser_note": "The municipal council is an adviser in cases of an out-of-plan activity that the council designated (Omgevingswet art. 16.15a under b). Whether this plan is one of them is not in the sources here.",
+      "assumes": "The competent authority weighs the application in the usual way, with a view to a balanced allocation of functions to locations."
+    },
+    "parking_deviation": {
+      "asks": {},
+      "assumes": "The competent authority assesses the developer’s justification in the usual way."
+    },
+    "neighbours": {
+      "note": "A dispute between neighbours is for the civil court. The text of the source is not included, so no criteria are listed here. The spatial weighing is under the out-of-plan route.",
+      "asks": {},
+      "assumes": "The civil court judges the dispute in the usual way."
+    },
+    "vve": {
+      "note": "Not a decision of the municipality. The text of the source is not included, so no criteria are listed here.",
+      "asks": {},
+      "assumes": "The owners decide by the rules of their association; in a dispute the civil court judges in the usual way."
+    }
+  }
+}

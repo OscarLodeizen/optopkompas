@@ -1,0 +1,5 @@
+# Dependencies for source preparation and local regression tests (runtime server: stdlib only)
+PyYAML>=6,<7
+pytest>=8,<10
+playwright>=1.50,<2
+jsonschema>=4.22,<5

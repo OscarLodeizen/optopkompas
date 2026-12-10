@@ -1,0 +1,6 @@
+{
+  "expected_commit_prefix": "d68608b",
+  "provided_commit": null,
+  "commit_verified": false,
+  "note": "No .git means archive commit cannot be independently established; law/version and review excerpt checks still ran."
+}

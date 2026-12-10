@@ -1,0 +1,77 @@
+# DRAFT overlay, not a standalone law and not upstream-schema-validated.
+law: besluit_bouwwerken_leefomgeving
+version: '2026-09-24'
+article: '2.25'
+url: https://wetten.overheid.nl/BWBR0041297/2026-09-24#Artikel2.25
+verified: false
+scope: Alle zes aanwijzingscriteria a–f voor de dakroute. Uitsluitend een voorlopige aanwijzing; geen definitieve
+  vergunningplicht. Bbl 2.26, 2.27, 2.17 en toepassingsbereik afzonderlijk. Afbakening bij verbouw juridisch te
+  bevestigen.
+machine_readable:
+  execution:
+    produces:
+      legal_character: INFORMATIEF
+      decision_type: GEEN_BESLUIT
+    parameters:
+    - name: bouwactiviteit_met_dak
+      type: boolean
+      required: false
+      description: 'Bevestigde kwalificatie: beoogde bouwactiviteit betreft een gebouw of ander bouwwerk met dak.'
+    - name: niet_op_grond
+      type: boolean
+      required: false
+      description: Criterium a; juiste afbakening en meetwijze vooraf vastgesteld.
+    - name: hoogte_m
+      type: number
+      required: false
+      description: Criterium b; hoogte volgens toepasselijke meetmethode vanaf grond, niet toegevoegde verdiepinghoogte.
+    - name: verblijfsgebied_tweede_of_hoger
+      type: boolean
+      required: false
+      description: Criterium c; meer dan één bouwlaag en verblijfsgebied op tweede of hogere bouwlaag, als geheel
+        vastgesteld.
+    - name: niet_grondgebonden_buitenruimte
+      type: boolean
+      required: false
+      description: Criterium d; dakterras, balkon of andere buitenruimte niet op de grond.
+    - name: wordt_hoofdgebouw
+      type: boolean
+      required: false
+      description: Criterium e; gevolg van de bouwactiviteit is een hoofdgebouw.
+    - name: weg_spoor_water_over_bouwwerk
+      type: boolean
+      required: false
+      description: Criterium f; weg, spoorweg of waterweg loopt over bouwwerk.
+    output:
+    - name: bbl_225_aanwijzingscriterium_met_dak
+      type: boolean
+      description: Of het bevestigde dakbouwwerk ten minste één criterium van art. 2.25 vervult; geen oordeel over
+        uitzonderingen of andere activiteiten.
+    actions:
+    - output: bbl_225_aanwijzingscriterium_met_dak
+      value:
+        operation: AND
+        conditions:
+        - operation: EQUALS
+          subject: $bouwactiviteit_met_dak
+          value: true
+        - operation: OR
+          conditions:
+          - operation: EQUALS
+            subject: $niet_op_grond
+            value: true
+          - operation: GREATER_THAN
+            subject: $hoogte_m
+            value: 5
+          - operation: EQUALS
+            subject: $verblijfsgebied_tweede_of_hoger
+            value: true
+          - operation: EQUALS
+            subject: $niet_grondgebonden_buitenruimte
+            value: true
+          - operation: EQUALS
+            subject: $wordt_hoofdgebouw
+            value: true
+          - operation: EQUALS
+            subject: $weg_spoor_water_over_bouwwerk
+            value: true

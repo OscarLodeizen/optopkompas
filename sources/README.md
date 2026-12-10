@@ -1,0 +1,3 @@
+# Supplied legislative source archive
+
+Exact original uploaded bytes, unchanged. See `../regelrecht/staged/source-index.json` for SHA-256, versions and source URLs. Bbl 2026-09-24, Ow 2026-07-01, Bkl 2026-10-01 are full supplied YAMLs, separate from scoped executable enrichments. Rotterdam PDFs: Omgevingsplan, Kader Optoppen, parking policy Gemeenteblad 2025 184867. The Omgevingsplan was a browser print and has an overlay; original official links are used in the map. Kader has credited photos; check applicable reuse rights before making the repository public. No personal data intentionally collected or included in scenarios. No independently authenticated corpus Git commit asserted.

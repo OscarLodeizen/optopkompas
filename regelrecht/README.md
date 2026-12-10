@@ -1,0 +1,21 @@
+# RegelRecht corpus and native integration
+
+The standalone application executes the committed real WASM engine (version 0.3.0, supplied pin `43a4be920625de175d201e91bf5cd307bb504dad`). `staged/regulation/` holds the two scoped, schema-validated law files and their scenario features. The national Bbl source enrichment inputs are `regulation/` (original 7.10) and `draft-enrichments/` (2.25 and 2.27(1)(b)); the parking transcription/enrichment and scenarios are in `municipal/`. These are **source inputs** to `prepare_course.py`, not additional runnable dashboards. Original national/municipal evidence is in `../sources/`.
+
+`python regelrecht/prepare_course.py --out <new-path>` regenerates the scoped staged corpus without overwriting the reviewed snapshot. `prepare_rules.py`, `source-pins.json` and `source-seeds.yaml` support provenance/staging. Use the root README for the required `npm run build:portal` before `native_setup.py install`, and for native validator, BDD, build and browser test commands. The installer uses the supplied `vendor/regelrecht-upstream.zip` and checks its SHA-256, applies the extension to a disposable `.work/regelrecht` tree and records copied file fingerprints. `verify` only creates a native verification receipt after actual validator and BDD commands succeed. `build-ui` builds the upstream native engine and portal without skipping its prebuild checks. The embedded app itself uses the supplied WASM; the upstream UI uses its own instance. A local integration is not a claim of official adoption or legal approval.
+
+The fixed evaluation date is 2026-12-06; exact law versions may precede this date. No live legislative updates or full legal coverage are implied.
+## Sources and generated copies
+
+Some law files exist twice: once as a source and once as a generated copy. Edit the source, never the copy, then regenerate. `tests/test_integrity.py` fails when `staged/` or `model.json` is not what the generators make from the committed sources. Paths are from this folder unless they start with `../`.
+
+| Edit here (source) | Generated there (do not edit) | Regenerate with |
+|---|---|---|
+| Bbl 7.10: `regulation/nl/amvb/besluit_bouwwerken_leefomgeving/2026-09-24.yaml` (its text, url and references must equal `../sources/national/`). Bbl 2.25 and 2.27(1)(b): the article text, url and references come from `../sources/national/regulation/nl/amvb/besluit_bouwwerken_leefomgeving/2026-09-24.yaml`, only the logic (`machine_readable`) from `draft-enrichments/bbl-2.25.yaml`, `bbl-2.27.yaml`; `source-pins.json` holds the review excerpts they are checked against | `staged/regulation/nl/amvb/besluit_bouwwerken_leefomgeving/2026-09-24.yaml` | `prepare_course.py` (below) |
+| `regulation/nl/amvb/besluit_bouwwerken_leefomgeving/scenarios/sloopmelding.feature` and `draft-enrichments/*.feature` | `staged/regulation/nl/amvb/besluit_bouwwerken_leefomgeving/scenarios/` | `prepare_course.py` |
+| `municipal/2025-04-30.yaml` and `municipal/art17.feature` | `staged/regulation/nl/beleidsregel/rotterdam_parkeernormen_2025/` (law, and `scenarios/art17.feature`) | `prepare_course.py` |
+| `../sources/` and the files above | `staged/source-index.json`, `staged/staged-rules.json`, `staged/corpus-provenance.json` | `prepare_course.py` |
+| `../rule-map/integration/build_model.py`, `source_register.py`, `judgements.py`, which read `staged/regulation/`, `../sources/national/`, `../sources/rotterdam/*.pdf` and `municipal/2025-04-30.yaml` (hashes and excerpts go into the model) | `../rule-map/integration/data/model.json` | from the root: `python rule-map/integration/build_model.py` |
+| `staged/regulation/` and `model.json` | `../optopkompas-app/public/laws/`, `public/model.json` (not committed) | runs by itself before `npm run dev`, `build` and `test` (`optopkompas-app/scripts/copy-assets.js`) |
+
+`prepare_course.py` never writes into an existing folder. From the root, run `python regelrecht/prepare_course.py --out <new-folder>`, replace the contents of `regelrecht/staged/` with those of `<new-folder>` (keep the local `verification.json`, it is not committed), then run `python rule-map/integration/build_model.py` because the model records the law hashes. `python -m pytest -q tests/test_integrity.py` checks both copies.

@@ -1,0 +1,1939 @@
+{
+  "native_engine_pin": "43a4be920625de175d201e91bf5cd307bb504dad",
+  "native_laws": {
+    "besluit_bouwwerken_leefomgeving": {
+      "path": "/data/laws/amvb/besluit_bouwwerken_leefomgeving/2026-09-24.yaml",
+      "version": "2026-09-24",
+      "sha256": "74bdecf981d0df7fb0171e31656458fb1844320f9d47366bcb18377456f46c52"
+    },
+    "rotterdam_parkeernormen_2025": {
+      "path": "/data/laws/beleidsregel/rotterdam_parkeernormen_2025/2025-04-30.yaml",
+      "version": "2025-04-30",
+      "sha256": "8583b6a26327cbbdd4924bd3d59a9056728564206951243d19d583df0c3ac588"
+    }
+  },
+  "schema_version": 2,
+  "engine_groups": [
+    {
+      "id": "B7",
+      "article": "7.10",
+      "params": [
+        "asbest_wordt_verwijderd",
+        "sloopafval_m3",
+        "uitzondering_vierde_lid_van_toepassing",
+        "verkorte_termijn_tweede_lid_van_toepassing"
+      ],
+      "gate": "demolition",
+      "outputs": {
+        "sloopmelding_vereist": "boolean",
+        "minimale_meldtermijn_weken": "number"
+      },
+      "staged": false,
+      "law_id": "besluit_bouwwerken_leefomgeving"
+    },
+    {
+      "id": "B25",
+      "article": "2.25",
+      "params": [
+        "bouwactiviteit_met_dak",
+        "niet_op_grond",
+        "hoogte_m",
+        "verblijfsgebied_tweede_of_hoger",
+        "niet_grondgebonden_buitenruimte",
+        "wordt_hoofdgebouw",
+        "weg_spoor_water_over_bouwwerk"
+      ],
+      "gate": null,
+      "outputs": {
+        "bbl_225_aanwijzingscriterium_met_dak": "boolean"
+      },
+      "staged": true,
+      "law_id": "besluit_bouwwerken_leefomgeving"
+    },
+    {
+      "id": "B27",
+      "article": "2.27",
+      "params": [
+        "gedeeltelijk_vernieuwen_veranderen_vergroten",
+        "draagconstructie_wijzigt",
+        "brandcompartimentindeling_wijzigt",
+        "gevelisolatie_gevelpaneel_wijzigt_buiten_spouwuitzondering"
+      ],
+      "gate": null,
+      "outputs": {
+        "bbl_227_lid1b_uitzonderingsvoorwaarden": "boolean"
+      },
+      "staged": true,
+      "law_id": "besluit_bouwwerken_leefomgeving"
+    },
+    {
+      "id": "P17",
+      "law_id": "rotterdam_parkeernormen_2025",
+      "article": "17",
+      "params": [
+        "parking_policy_applies",
+        "residential_optopping",
+        "parking_shortfall",
+        "discounts_insufficient",
+        "onsite_impossible",
+        "alternative_impossible",
+        "parking_justification"
+      ],
+      "gate": null,
+      "outputs": {
+        "art17_optopping_voorwaarden_gemeld": "boolean",
+        "art17_onderbouwing_gemeld": "boolean"
+      },
+      "staged": true
+    }
+  ],
+  "scope": "Optopping met nieuwe woningen, Rotterdam; onderzoeksprototype",
+  "as_of": "2026-12-06",
+  "sources": {
+    "B7": {
+      "instrument": "Bbl",
+      "article": "7.10 lid 1–5",
+      "url": "https://wetten.overheid.nl/BWBR0041297/2026-09-24#Artikel7.10",
+      "version": "2026-09-24",
+      "text_status": "supplied_yaml",
+      "verified": false,
+      "archive_path": "sources/national/regulation/nl/amvb/besluit_bouwwerken_leefomgeving/2026-09-24.yaml",
+      "sha256": "d867c5cc5253edfdbea66bffc6f70e5e296986daa47edda6d062089314d7abfb",
+      "excerpts": [
+        {
+          "label": "Artikel 7.10",
+          "url": "https://wetten.overheid.nl/BWBR0041297/2026-09-24#Artikel7.10",
+          "text": "1 Het is verboden een bouwwerk of gedeelte daarvan te slopen als daarbij asbest wordt verwijderd of de hoeveelheid\nsloopafval naar redelijke inschatting meer dan 10 m3 bedraagt, zonder dit ten minste vier weken voor het begin van\nde sloopwerkzaamheden te melden.\n\n2 De in het eerste lid genoemde termijn is ten minste een week als:\n\na. de sloopwerkzaamheden in het kader van reparatie- of mutatieonderhoudswerkzaamheden worden verricht aan een\nasbesthoudende toepassing en handhaving van de termijn tot onnodige leegstand zou leiden of het gebruiksgenot van\nhet bouwwerk ernstig zou belemmeren; of\n\nb. de sloopwerkzaamheden bestaan uit het anders dan in de uitoefening van een beroep of bedrijf in zijn geheel\nverwijderen van geschroefde, asbesthoudende platen waarin de asbestvezels hechtgebonden zijn, anders dan dakleien,\nof van asbesthoudende vloertegels of niet-gelijmde, asbesthoudende vloerbedekking, uit een woonfunctie of\nnevengebruiksfunctie daarvan, voor zover die woonfunctie of die nevengebruiksfunctie niet in het kader van een\nberoep of bedrijf wordt gebruikt of bedoeld is voor gebruik in dat kader en de oppervlakte van de te verwijderen\nasbesthoudende platen, vloertegels of vloerbedekking in totaal ten hoogste 35 m2 bedraagt.\n\n3 Als dit naar het oordeel van het bevoegd gezag nodig is, kan worden afgeweken van de in het eerste en tweede lid\ngenoemde termijnen.\n\n4 Het eerste lid is niet van toepassing op het:\n\na. slopen van een seizoensgebonden bouwwerk;\n\nb. slopen op grond van een maatwerkvoorschrift als bedoeld in [artikel 3.6][ref1], of van een besluit tot oplegging\nvan een last onder bestuursdwang of last onder dwangsom; en\n\nc. slopen dat alleen bestaat uit het in de uitoefening van een beroep of bedrijf:\n\n1°. geheel of gedeeltelijk verwijderen van asbesthoudende waterleidingbuizen, gasleidingbuizen, rioolleidingbuizen,\ntelecombuizen en mantelbuizen, voor zover deze deel uitmaken van een ondergronds openbaar water-, gas-, elektra-,\nriool- of telecomleidingnet;\n\n2°. geheel of gedeeltelijk verwijderen van asbesthoudende geklemde vloerplaten onder een verwarmingstoestel;\n\n3°. als een geheel verwijderen van asbesthoudende verwarmingstoestellen;\n\n4°. geheel of gedeeltelijk verwijderen van asbesthoudende beglazingskit dat is verwerkt in de constructie van een\nkas;\n\n5°. geheel of gedeeltelijk verwijderen van asbesthoudende rem- en frictiematerialen;\n\n6°. geheel of gedeeltelijk verwijderen van asbesthoudende pakkingen uit:\n\ni. een verbrandingsmotor;\n\nii. een verwarmingstoestel met een nominaal vermogen dat lager is dan 2.250 kW; of\n\niii. een procesinstallatie of onderdelen van een procesinstallatie, inclusief aan- en afvoerende leidingen; en\n\n7°. geheel of gedeeltelijk verwijderen van gas- en elektrotechnische componenten die aanwezig zijn\nin een distributiesysteem, bedoeld in [artikel 1.1 van de Energiewet][ref2], door of vanwege een\ndistributiesysteembeheerder, bedoeld in artikel 1.1 van die wet.\n\n5 Een sloopmelding kan betrekking hebben op meerdere bouwwerken op hetzelfde terrein of op met elkaar samenhangende\nterreinen.\n\n\n[ref1]: https://wetten.overheid.nl/BWBR0041297#Artikel3.6\n[ref2]: https://wetten.overheid.nl/BWBR0050714#Artikel1.1"
+        }
+      ]
+    },
+    "OW5": {
+      "instrument": "Omgevingswet",
+      "article": "5.1 lid 1 a en lid 2 a",
+      "url": "https://wetten.overheid.nl/BWBR0037885/2026-07-01#Artikel5.1",
+      "version": "2026-07-01",
+      "text_status": "supplied_yaml",
+      "verified": false,
+      "archive_path": "sources/national/regulation/nl/wet/omgevingswet/2026-07-01.yaml",
+      "sha256": "77923076e378536f5589c4078e681aaf5802de1d29b03f0c2c25d92d4065cc6a",
+      "excerpts": [
+        {
+          "label": "Artikel 5.1",
+          "url": "https://wetten.overheid.nl/BWBR0037885/2026-07-01#Artikel5.1",
+          "text": "1 Het is verboden zonder omgevingsvergunning de volgende activiteiten te verrichten:\n\na. een omgevingsplanactiviteit,\n\nb. een rijksmonumentenactiviteit,\n\nc. een ontgrondingsactiviteit,\n\nd. een stortingsactiviteit op zee,\n\ne. een Natura 2000-activiteit,\n\nf. een jachtgeweeractiviteit,\n\ng. een valkeniersactiviteit,\n\ntenzij het gaat om een bij algemene maatregel van bestuur aangewezen geval.\n\n2 Het is verboden zonder omgevingsvergunning de volgende activiteiten te verrichten:\n\na. een bouwactiviteit,\n\nb. een milieubelastende activiteit,\n\nc. een lozingsactiviteit op:\n\n1°. een oppervlaktewaterlichaam,\n\n2°. een zuiveringtechnisch werk,\n\nd. een wateronttrekkingsactiviteit,\n\ne. een mijnbouwlocatieactiviteit,\n\nf. een beperkingengebiedactiviteit met betrekking tot:\n\n1°. een weg,\n\n2°. een waterstaatswerk,\n\n3°. een luchthaven,\n\n4°. een hoofdspoorweg, lokale spoorweg of bijzondere spoorweg,\n\n5°. een installatie in een waterstaatswerk,\n\ng. een flora- en fauna-activiteit,\n\nvoor zover het gaat om een bij algemene maatregel van bestuur aangewezen geval."
+        }
+      ]
+    },
+    "B25": {
+      "instrument": "Bbl",
+      "article": "2.25",
+      "url": "https://wetten.overheid.nl/BWBR0041297/2026-09-24#Artikel2.25",
+      "version": "2026-09-24",
+      "text_status": "supplied_yaml",
+      "verified": false,
+      "archive_path": "sources/national/regulation/nl/amvb/besluit_bouwwerken_leefomgeving/2026-09-24.yaml",
+      "sha256": "d867c5cc5253edfdbea66bffc6f70e5e296986daa47edda6d062089314d7abfb",
+      "excerpts": [
+        {
+          "label": "Artikel 2.25",
+          "url": "https://wetten.overheid.nl/BWBR0041297/2026-09-24#Artikel2.25",
+          "text": "Het verbod, bedoeld in [artikel 5.1, tweede lid, van de wet][ref1], om zonder omgevingsvergunning een\nbouwactiviteit te verrichten, geldt voor een bouwactiviteit, voor zover die betrekking heeft op een gebouw of ander\nbouwwerk met een dak en dat gebouw of andere bouwwerk:\n\na. niet op de grond staat;\n\nb. hoger is dan 5 m;\n\nc. bij meer dan een bouwlaag, is voorzien van een verblijfsgebied op de tweede bouwlaag of hoger;\n\nd. is voorzien van een dakterras, balkon of andere niet op de grond gelegen buitenruimte;\n\ne. als gevolg van de bouwactiviteit een hoofdgebouw wordt; of\n\nf. een bouwwerk is waaroverheen een weg, spoorweg of waterweg loopt.\n\n\n[ref1]: https://wetten.overheid.nl/BWBR0037885#Artikel5.1"
+        }
+      ]
+    },
+    "B27": {
+      "instrument": "Bbl",
+      "article": "2.27; 2.17",
+      "url": "https://wetten.overheid.nl/BWBR0041297/2026-09-24#Artikel2.27",
+      "version": "2026-09-24",
+      "text_status": "supplied_yaml",
+      "verified": false,
+      "archive_path": "sources/national/regulation/nl/amvb/besluit_bouwwerken_leefomgeving/2026-09-24.yaml",
+      "sha256": "d867c5cc5253edfdbea66bffc6f70e5e296986daa47edda6d062089314d7abfb",
+      "excerpts": [
+        {
+          "label": "Artikel 2.27",
+          "url": "https://wetten.overheid.nl/BWBR0041297/2026-09-24#Artikel2.27",
+          "text": "1 In afwijking van de [artikelen 2.25][ref1] en [2.26][ref2] geldt het verbod, bedoeld in\n[artikel 5.1, tweede lid, van de wet][ref3], om zonder omgevingsvergunning een bouwactiviteit te verrichten niet\nvoor de in die artikelen aangewezen bouwactiviteiten als die betrekking hebben op:\n\na. een bouwwerk dat valt onder gevolgklasse 1 als bedoeld in [artikel 2.17][ref4]; of\n\nb. het gedeeltelijk vernieuwen, veranderen of vergroten van een bouwwerk waarbij de volgende onderdelen niet\nwijzigen:\n\n1°. de draagconstructie;\n\n2°. de indeling in brandcompartimenten, subbrandcompartimenten of beschermde subbrandcompartimenten; en\n\n3°. de isolatie van de gevel, of een gevelpaneel, anders dan isolatie in een bestaande spouw met instandhouding van\nhet bestaande buitengevelblad.\n\n2 In afwijking van de [artikelen 2.25][ref5] en [2.26][ref6] en ongeacht of een uitzondering als bedoeld in het\neerste lid van toepassing is, geldt het verbod, bedoeld in [artikel 5.1, tweede lid, van de wet][ref7], om zonder\nomgevingsvergunning een bouwactiviteit te verrichten ook niet voor een bouwactiviteit die betrekking heeft op een\nvan de volgende bouwwerken:\n\na. een dakkapel;\n\nb. een dakraam, daklicht, lichtstraat of soortgelijke daglichtvoorziening in een dak;\n\nc. een kozijn, kozijninvulling of boeideel, of stucwerk;\n\nd. een gevelpaneel, of na-isolatie van de gevel, aan een bouwwerk als dat geen vloer heeft met een verblijfsgebied\nop een hoogte van meer dan 13 m;\n\ne. een vlaggenmast die niet hoger is dan 6 m;\n\nf. een magazijnstelling die:\n\n1°. niet hoger is dan 8,5 m;\n\n2°. alleen steunt op de vloer van het gebouw waarin zij wordt geplaatst; en\n\n3°. niet is voorzien van een verdiepingsvloer of loopbrug;\n\ng. een op de grond staand zwembad, bubbelbad of soortgelijke voorziening of een vijver;\n\nh. een antenne-installatie met bijbehorend opstelpunt ten behoeve van de C2000-infrastructuur voor de mobiele\ncommunicatie door hulpverleningsdiensten;\n\ni. een bouwwerk, geen gebouw zijnde, voor een infrastructurele of openbare voorziening, als het gaat om een van de\nvolgende bouwwerken:\n\n1°. een bouwwerk voor het weren van voorwerpen die de veiligheid van het weg-, spoorweg-, water- of luchtverkeer in\ngevaar kunnen brengen;\n\n2°. een bouwwerk voor de beveiliging van een weg, spoor- of waterweg of een spoorweg- of luchtvaartterrein;\n\n3°. een bouwwerk voor de verkeersregeling, verkeersgeleiding, handhaving van de verkeersregels, wegaanduiding, het\nopladen van accu’s van voertuigen, verlichting of tolheffing;\n\n4°. een bouwwerk voor het verschaffen van toegang tot het openbaar vervoer of openbaar vervoersgebouwen;\n\n5°. een bouwwerk voor het overbruggen van hoogtes door personen met een handicap in en nabij openbaar\nvervoersgebouwen of perrons;\n\n6°. een bovenleiding met de bijbehorende draagconstructie of seinpalen;\n\n7°. een ondergronds buis- of leidingstelsel, met inbegrip van een ondergrondse faunapassage;\n\n8°. een container voor het inzamelen van huishoudelijke afvalstoffen als bedoeld in\n[artikel 1.1, eerste lid, van de Wet milieubeheer][ref8] die:\n\ni. niet hoger is dan 2 m; en\n\nii. als bovengronds geplaatst: een oppervlakte heeft van niet meer dan 4 m2;\n\n9°. een elektronische sirene voor het waarschuwen van de bevolking bij calamiteiten of de dreiging daarvan, met\ninbegrip van de daarbij behorende bevestigingsconstructie;\n\n10°. straatmeubilair; of\n\n11°. meubilair in openbaar vervoersgebouwen of op perrons;\n\nj. een bouwkeet, bouwbord, steiger, heistelling, hijskraan, damwand, terreininrichting of andere\nhulpconstructie die functioneel is voor bouw-, onderhouds- of sloopwerkzaamheden, tijdelijke werkzaamheden\nin de grond-, weg- of waterbouw of werkzaamheden met een verplaatsbaar mijnbouwwerk als bedoeld in\n[artikel 3.322, eerste lid, van het Besluit activiteiten leefomgeving][ref9], bij plaatsing op of in de\nonmiddellijke nabijheid van het terrein waarop die werkzaamheden worden verricht;\n\nk. een collector voor warmteopwekking of een paneel voor elektriciteitsopwekking;\n\nl. een zonwering, rolhek, luik of rolluik aan of in een gebouw;\n\nm. een afscheiding tussen balkons of dakterrassen;\n\nn. een bouwwerk voor een nutsvoorziening, de waterhuishouding, het meten van de luchtkwaliteit, het\ntelecommunicatieverkeer, het openbaar vervoer of het weg-, spoorweg-, water- of luchtverkeer, dat niet hoger is dan\n5 m.\n\n\n[ref1]: https://wetten.overheid.nl/BWBR0041297#Artikel2.25\n[ref2]: https://wetten.overheid.nl/BWBR0041297#Artikel2.26\n[ref3]: https://wetten.overheid.nl/BWBR0037885#Artikel5.1\n[ref4]: https://wetten.overheid.nl/BWBR0041297#Artikel2.17\n[ref5]: https://wetten.overheid.nl/BWBR0041297#Artikel2.25\n[ref6]: https://wetten.overheid.nl/BWBR0041297#Artikel2.26\n[ref7]: https://wetten.overheid.nl/BWBR0037885#Artikel5.1\n[ref8]: https://wetten.overheid.nl/BWBR0003245#Artikel1.1\n[ref9]: https://wetten.overheid.nl/BWBR0041330#Artikel3.322"
+        },
+        {
+          "label": "Artikel 2.17",
+          "url": "https://wetten.overheid.nl/BWBR0041297/2026-09-24#Artikel2.17",
+          "text": "1 Categorieën bouwwerken als bedoeld in [artikel 7ab, eerste lid, van de Woningwet][ref1] zijn bouwactiviteiten die\nvallen onder gevolgklasse 1 als bedoeld in het tweede lid.\n\n2 Een bouwactiviteit valt onder gevolgklasse 1 als:\n\na. de bouwactiviteit geen rijksmonument, voorbeschermd rijksmonument, provinciaal monument, voorbeschermd\nprovinciaal monument, gemeentelijk monument of voorbeschermd gemeentelijk monument betreft;\n\nb. de bouwactiviteit alleen ten dienste staat van een gebruiksfunctie als bedoeld in het derde lid;\n\nc. de bouwactiviteit niet betreft een bouwwerk waar voor het in gebruik nemen of gebruiken van het bouwwerk een\ngebruiksmelding als bedoeld in [artikel 6.7, eerste lid][ref2], is vereist;\n\nd. bij de bouwactiviteit geen gelijkwaardige maatregel wordt toegepast in verband met een in dit besluit uit het\noogpunt van constructieve veiligheid of brandveiligheid gestelde regel;\n\ne. bij de bouwactiviteit geen toepassing is gegeven aan NEN 6060 of NEN 6079 bij het bepalen van de\ngebruiksoppervlakte van een brandcompartiment;\n\nf. de bouwactiviteit niet betreft een bouwwerk dat behoort tot een geval waarin een milieubelastende activiteit\nvergunningplichtig is op grond van [hoofdstuk 3 van het Besluit activiteiten leefomgeving][ref3].\n\n3 De gebruiksfunctie, bedoeld in het tweede lid, onder b, is:\n\na. een niet in een woongebouw gelegen grondgebonden woonfunctie, niet zijnde een woonfunctie voor zorg of een\nwoonfunctie voor kamergewijze verhuur, en nevenfuncties daarvan;\n\nb. een woonfunctie en nevenfuncties daarvan, voor zover het bouwwerk een drijvend bouwwerk betreft;\n\nc. een niet in een logiesgebouw gelegen grondgebonden logiesfunctie;\n\nd. een industriefunctie en nevengebruiksfuncties daarvan, voor zover het bouwwerk uit niet meer dan twee bouwlagen\nbestaat;\n\ne. een industriefunctie als nevengebruiksfunctie van een andere gebruiksfunctie, voor zover gelegen in een\nbijbehorend bouwwerk van niet meer dan twee bouwlagen;\n\nf. een bovengronds gelegen bouwwerk geen gebouw zijnde voor een infrastructurele voorziening bestemd voor langzaam\nverkeer, voor zover niet gelegen over een rijks- of provinciale weg en met een te overbruggen afstand van niet meer\ndan 20 meter; of\n\ng. een ander bovengronds gelegen bouwwerk geen gebouw zijnde dat niet hoger is dan 20 meter, met uitzondering van\neen infrastructurele voorziening bestemd voor verkeer anders dan bedoeld onder f en bouwwerken met een waterkerende\nfunctie.\n\n4 Het eerste lid is niet van toepassing op bouwactiviteiten die verbouwen betreffen.\n\n\n[ref1]: https://wetten.overheid.nl/BWBR0005181#Artikel7ab\n[ref2]: https://wetten.overheid.nl/BWBR0041297#Artikel6.7\n[ref3]: https://wetten.overheid.nl/BWBR0041330#Hoofdstuk3"
+        }
+      ]
+    },
+    "BKL3": {
+      "instrument": "Bkl",
+      "article": "8.3b",
+      "url": "https://wetten.overheid.nl/BWBR0041313/2026-10-01#Artikel8.3b",
+      "version": "2026-10-01",
+      "text_status": "supplied_yaml",
+      "verified": false,
+      "archive_path": "sources/national/regulation/nl/amvb/besluit_kwaliteit_leefomgeving/2026-10-01.yaml",
+      "sha256": "a1a3e2547ffa89e4af2676b2155b0004fb91ae2004e6bc301510eaf7f854fb6f",
+      "excerpts": [
+        {
+          "label": "Artikel 8.3b",
+          "url": "https://wetten.overheid.nl/BWBR0041313/2026-10-01#Artikel8.3b",
+          "text": "1 Voor zover een aanvraag om een omgevingsvergunning betrekking heeft op een bouwactiviteit die het bouwen van\neen nieuw bouwwerk inhoudt, wordt de omgevingsvergunning alleen verleend als aannemelijk is dat wordt voldaan aan\nde regels van [hoofdstuk 4 van het Besluit bouwwerken leefomgeving][ref1] en de maatwerkregels die op grond van\n[artikel 4.7 van dat besluit][ref2] in het omgevingsplan zijn gesteld.\n\n2 Voor zover een aanvraag om een omgevingsvergunning betrekking heeft op een bouwactiviteit die het verbouwen of\nhet verplaatsen van een bestaand bouwwerk inhoudt, wordt de omgevingsvergunning alleen verleend als aannemelijk is\ndat wordt voldaan aan de regels van [hoofdstuk 5 van het Besluit bouwwerken leefomgeving][ref3].\n\n\n[ref1]: https://wetten.overheid.nl/BWBR0041297#Hoofdstuk4\n[ref2]: https://wetten.overheid.nl/BWBR0041297#Artikel4.7\n[ref3]: https://wetten.overheid.nl/BWBR0041297#Hoofdstuk5"
+        }
+      ]
+    },
+    "B59": {
+      "instrument": "Bbl",
+      "article": "5.9; 4.12–4.14",
+      "url": "https://wetten.overheid.nl/BWBR0041297/2026-09-24#Artikel5.9",
+      "version": "2026-09-24",
+      "text_status": "supplied_yaml",
+      "verified": false,
+      "archive_path": "sources/national/regulation/nl/amvb/besluit_bouwwerken_leefomgeving/2026-09-24.yaml",
+      "sha256": "d867c5cc5253edfdbea66bffc6f70e5e296986daa47edda6d062089314d7abfb",
+      "excerpts": [
+        {
+          "label": "Artikel 5.9",
+          "url": "https://wetten.overheid.nl/BWBR0041297/2026-09-24#Artikel5.9",
+          "text": "1 Op het verbouwen van een bouwwerk zijn de [artikelen 4.12 tot en met 4.14][ref1] van toepassing, waarbij in\nplaats van het in die artikelen aangegeven niveau van eisen wordt uitgegaan van het niveau voor verbouw zoals\naangegeven in NEN 8700.\n\n2 Op het verbouwen van een drijvend bouwwerk zijn de [artikelen 4.15a tot en met 4.15e][ref2] van toepassing.\n\n\n[ref1]: https://wetten.overheid.nl/BWBR0041297#Artikel4.12\n[ref2]: https://wetten.overheid.nl/BWBR0041297#Artikel4.15a"
+        },
+        {
+          "label": "Artikel 4.12",
+          "url": "https://wetten.overheid.nl/BWBR0041297/2026-09-24#Artikel4.12",
+          "text": "Een bouwconstructie bezwijkt gedurende de in NEN-EN 1990 bedoelde ontwerplevensduur niet bij de fundamentele belastingscombinaties, bedoeld in NEN-EN 1990."
+        },
+        {
+          "label": "Artikel 4.13",
+          "url": "https://wetten.overheid.nl/BWBR0041297/2026-09-24#Artikel4.13",
+          "text": "1 Een bouwconstructie bezwijkt gedurende de in NEN-EN 1990 bedoelde ontwerplevensduur niet bij de buitengewone belastingscombinaties, bedoeld in NEN-EN 1990, als dit leidt tot het bezwijken van een andere bouwconstructie die niet in de directe nabijheid ligt van de bouwconstructie. Daarbij wordt uitgegaan van de bekende buitengewone belastingen, bedoeld in NEN-EN 1991.\n\n2 Een dak of een vloerafscheiding bezwijkt gedurende de in NEN-EN 1990 bedoelde ontwerplevensduur niet bij de buitengewone belastingscombinaties, bedoeld in NEN-EN 1990. Daarbij wordt uitgegaan van stootbelastingen, bedoeld in NEN-EN 1991."
+        },
+        {
+          "label": "Artikel 4.14",
+          "url": "https://wetten.overheid.nl/BWBR0041297/2026-09-24#Artikel4.14",
+          "text": "1 Het niet-bezwijken, bedoeld in de [artikelen 4.12][ref1] en [4.13][ref2], wordt bepaald volgens:\n\na. NEN-EN 1999 of NEN-EN 1993, als de constructie is vervaardigd van metaal als bedoeld in die normen;\n\nb. NEN-EN 1992 of NEN-EN 1996, als de constructie is vervaardigd van steenachtig materiaal als bedoeld in die\nnormen;\n\nc. NEN-EN 1994, als de constructie is vervaardigd van staal-beton als bedoeld in die norm;\n\nd. NEN-EN 1995, als de constructie is vervaardigd van hout als bedoeld in die norm;\n\ne. NEN 2608, als de constructie is vervaardigd van glas als bedoeld in die norm; of\n\nf. NEN 6707, als de constructie van de bevestiging van de dakbedekking is vervaardigd van materiaal als bedoeld in\ndie norm.\n\n2 Als een ander materiaal of een andere bepalingsmethode is toegepast dan bedoeld in het eerste lid, wordt het\nniet-bezwijken, bedoeld in de [artikelen 4.12][ref3] en [4.13][ref4], bepaald volgens NEN-EN 1990.\n\n3 Bij een niet in een woongebouw of logiesgebouw gelegen gebruiksfunctie kan bij het bepalen van het\nniet-bezwijken, bedoeld in de [artikelen 4.12][ref5] en [4.13][ref6], rekening worden gehouden met de\nstabiliteitsvoorziening van een op een aangrenzend perceel gelegen gebruiksfunctie van dezelfde soort.\n\n\n[ref1]: https://wetten.overheid.nl/BWBR0041297#Artikel4.12\n[ref2]: https://wetten.overheid.nl/BWBR0041297#Artikel4.13\n[ref3]: https://wetten.overheid.nl/BWBR0041297#Artikel4.12\n[ref4]: https://wetten.overheid.nl/BWBR0041297#Artikel4.13\n[ref5]: https://wetten.overheid.nl/BWBR0041297#Artikel4.12\n[ref6]: https://wetten.overheid.nl/BWBR0041297#Artikel4.13"
+        }
+      ]
+    },
+    "BOPA": {
+      "instrument": "Bkl",
+      "article": "8.0a lid 2; 8.0b–8.0e",
+      "url": "https://wetten.overheid.nl/BWBR0041313/2026-10-01#Artikel8.0a",
+      "version": "2026-10-01",
+      "text_status": "supplied_yaml",
+      "verified": false,
+      "archive_path": "sources/national/regulation/nl/amvb/besluit_kwaliteit_leefomgeving/2026-10-01.yaml",
+      "sha256": "a1a3e2547ffa89e4af2676b2155b0004fb91ae2004e6bc301510eaf7f854fb6f",
+      "excerpts": [
+        {
+          "label": "Artikel 8.0a",
+          "url": "https://wetten.overheid.nl/BWBR0041313/2026-10-01#Artikel8.0a",
+          "text": "1 Voor zover een aanvraag om een omgevingsvergunning betrekking heeft op een omgevingsplanactiviteit, wordt, als het gaat om een activiteit waarvoor in het omgevingsplan is bepaald dat het is verboden deze zonder omgevingsvergunning te verrichten, de omgevingsvergunning verleend als de activiteit niet in strijd is met de regels die in het omgevingsplan zijn gesteld over het verlenen van de omgevingsvergunning.\n\n2 Voor zover een aanvraag om een omgevingsvergunning betrekking heeft op een buitenplanse omgevingsplanactiviteit, wordt de omgevingsvergunning alleen verleend met het oog op een evenwichtige toedeling van functies aan locaties."
+        },
+        {
+          "label": "Artikel 8.0b",
+          "url": "https://wetten.overheid.nl/BWBR0041313/2026-10-01#Artikel8.0b",
+          "text": "1 Voor zover een aanvraag om een omgevingsvergunning betrekking heeft op een buitenplanse omgevingsplanactiviteit,\nanders dan een omgevingsplanactiviteit van provinciaal of nationaal belang, zijn op de beoordeling van de aanvraag\nvan overeenkomstige toepassing:\n\na. de regels van [hoofdstuk 5][ref1];\n\nb. op grond van [artikel 2.22 van de wet][ref2] gestelde regels over omgevingsplannen; en\n\nc. op grond van de [artikelen 2.33][ref3] en [2.34 van de wet][ref4] gegeven instructies over omgevingsplannen.\n\n2 Een omgevingsvergunning als bedoeld in het eerste lid wordt geweigerd als:\n\na. de omgevingsplanactiviteit zou leiden tot een situatie die niet is toegelaten op grond van een regel of\ninstructie als bedoeld in het eerste lid;\n\nb. de omgevingsplanactiviteit betrekking heeft op een voorbeschermingsregel in het omgevingsplan; of\n\nc. de omgevingsplanactiviteit het uitvoeren van een project waarvoor een projectbesluit is vastgesteld door een\nbestuursorgaan van de provincie of het Rijk belemmert.\n\n3 Het tweede lid, aanhef en onder c, is alleen van toepassing gedurende de termijn, bedoeld in\n[artikel 4.19a, derde lid, van de wet][ref5].\n\n4 Als in een op grond van [artikel 2.22 van de wet][ref6] gestelde regel over omgevingsplannen toepassing is\ngegeven aan [artikel 2.32, eerste lid, van de wet][ref7], kan een verzoek om ontheffing van de gestelde regel als\nbedoeld in dat lid ook worden gedaan door Onze Minister die het aangaat.\n\n\n[ref1]: https://wetten.overheid.nl/BWBR0041313#Hoofdstuk5\n[ref2]: https://wetten.overheid.nl/BWBR0037885#Artikel2.22\n[ref3]: https://wetten.overheid.nl/BWBR0037885#Artikel2.33\n[ref4]: https://wetten.overheid.nl/BWBR0037885#Artikel2.34\n[ref5]: https://wetten.overheid.nl/BWBR0037885#Artikel4.19a\n[ref6]: https://wetten.overheid.nl/BWBR0037885#Artikel2.22\n[ref7]: https://wetten.overheid.nl/BWBR0037885#Artikel2.32"
+        },
+        {
+          "label": "Artikel 8.0c",
+          "url": "https://wetten.overheid.nl/BWBR0041313/2026-10-01#Artikel8.0c",
+          "text": "1 Voor zover een aanvraag om een omgevingsvergunning betrekking heeft op een buitenplanse omgevingsplanactiviteit\nvan provinciaal belang, zijn op de beoordeling van de aanvraag van overeenkomstige toepassing:\n\na. de regels van [hoofdstuk 5][ref1];\n\nb. op grond van [artikel 2.22 van de wet][ref2] gestelde regels over omgevingsplannen, voor zover die ook gelden\nvoor een projectbesluit dat wordt vastgesteld door gedeputeerde staten; en\n\nc. op grond van [artikel 2.22 van de wet][ref3] gestelde regels over een projectbesluit dat wordt vastgesteld\ndoor gedeputeerde staten, voor zover die strekken tot uitvoering van [afdeling 7.2][ref4] of [7.3][ref5] en andere\nregels zijn dan de regels over omgevingsplannen, bedoeld onder b; en\n\nd. op grond van [artikel 2.34 van de wet][ref6] gegeven instructies over omgevingsplannen.\n\n2 Een omgevingsvergunning als bedoeld in het eerste lid wordt geweigerd als:\n\na. de omgevingsplanactiviteit zou leiden tot een situatie die niet is toegelaten op grond van een regel of\ninstructie als bedoeld in het eerste lid;\n\nb. de omgevingsplanactiviteit betrekking heeft op een voorbeschermingsregel in het omgevingsplan die is gesteld bij\neen voorbereidingsbesluit van een bestuursorgaan van de provincie of het Rijk; of\n\nc. de omgevingsplanactiviteit het uitvoeren van een project waarvoor een projectbesluit is vastgesteld door een\nbestuursorgaan van het Rijk belemmert.\n\n3 Het tweede lid, aanhef en onder c, is alleen van toepassing gedurende de termijn, bedoeld in\n[artikel 4.19a, derde lid, van de wet][ref7].\n\n\n[ref1]: https://wetten.overheid.nl/BWBR0041313#Hoofdstuk5\n[ref2]: https://wetten.overheid.nl/BWBR0037885#Artikel2.22\n[ref3]: https://wetten.overheid.nl/BWBR0037885#Artikel2.22\n[ref4]: https://wetten.overheid.nl/BWBR0041313#Hoofdstuk7\n[ref5]: https://wetten.overheid.nl/BWBR0041313#Hoofdstuk7\n[ref6]: https://wetten.overheid.nl/BWBR0037885#Artikel2.34\n[ref7]: https://wetten.overheid.nl/BWBR0037885#Artikel4.19a"
+        },
+        {
+          "label": "Artikel 8.0d",
+          "url": "https://wetten.overheid.nl/BWBR0041313/2026-10-01#Artikel8.0d",
+          "text": "1 Voor zover een aanvraag om een omgevingsvergunning betrekking heeft op een buitenplanse omgevingsplanactiviteit\nvan nationaal belang, zijn op de beoordeling van de aanvraag van overeenkomstige toepassing:\n\na. de regels, bedoeld in [artikel 9.1, tweede lid][ref1];\n\nb. de [artikelen 9.2][ref2] en [9.3][ref3]; en\n\nc. op grond van [artikel 2.34, vierde lid, van de wet][ref4] gegeven instructies over omgevingsplannen.\n\n2 Een omgevingsvergunning als bedoeld in het eerste lid wordt geweigerd als:\n\na. de omgevingsplanactiviteit zou leiden tot een situatie die niet is toegelaten op grond van een regel, artikel of\ninstructie als bedoeld in het eerste lid; of\n\nb. de omgevingsplanactiviteit betrekking heeft op een voorbeschermingsregel in het omgevingsplan die is gesteld bij\neen voorbereidingsbesluit van een bestuursorgaan van het Rijk.\n\n\n[ref1]: https://wetten.overheid.nl/BWBR0041313#Artikel9.1\n[ref2]: https://wetten.overheid.nl/BWBR0041313#Artikel9.2\n[ref3]: https://wetten.overheid.nl/BWBR0041313#Artikel9.3\n[ref4]: https://wetten.overheid.nl/BWBR0037885#Artikel2.34"
+        },
+        {
+          "label": "Artikel 8.0e",
+          "url": "https://wetten.overheid.nl/BWBR0041313/2026-10-01#Artikel8.0e",
+          "text": "Voor zover een aanvraag om een omgevingsvergunning betrekking heeft op een buitenplanse omgevingsplanactiviteit\ndie betrekking heeft op een maatwerkregel in het omgevingsplan, wordt bij de beoordeling of wordt voldaan\naan [artikel 8.0a, tweede lid][ref1], rekening gehouden met de regels die gelden voor het stellen van die\nmaatwerkregel.\n\n\n[ref1]: https://wetten.overheid.nl/BWBR0041313#Artikel8.0a"
+        }
+      ]
+    },
+    "R627": {
+      "instrument": "Omgevingsplan Rotterdam",
+      "article": "6.27; 6.11; 6.19; 6.24–6.25",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR696362",
+      "version": "2025-12-25",
+      "text_status": "supplied_pdf",
+      "verified": false,
+      "archive_path": "sources/rotterdam/omgevingsplan.pdf",
+      "sha256": "263309307912d143bff571383b1a553ebcb9a5b75079dadbe5ec4969fe3aba56",
+      "pages": "8, 10–13",
+      "source_note": "Art. 6.11 lid 2: aantal woningen blijft gelijk bij toepassing van 6.19 en 6.24, behalve de genoemde mantelzorggevallen. Art. 6.27 verbiedt de omgevingsplanactiviteit bouwwerken zonder vergunning; controleer ook nationale uitzonderingen en locatie."
+    },
+    "R631": {
+      "instrument": "Omgevingsplan Rotterdam",
+      "article": "6.31–6.33",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR696362",
+      "version": "2025-12-25",
+      "text_status": "supplied_pdf",
+      "verified": false,
+      "archive_path": "sources/rotterdam/omgevingsplan.pdf",
+      "sha256": "263309307912d143bff571383b1a553ebcb9a5b75079dadbe5ec4969fe3aba56",
+      "pages": "14–15",
+      "source_note": "Art. 6.31 lid 1 vereist overeenstemming met paragraaf 6.3.3; lid 2 vereist op het aangewezen werkingsgebied ook overeenstemming met het tijdelijke omgevingsplan. Art. 6.32 is een specifieke binnenplanse route (wijzigingsbevoegdheid/uitwerkingsplicht), geen algemene vrijstelling."
+    },
+    "R636": {
+      "instrument": "Omgevingsplan Rotterdam",
+      "article": "6.36 lid 1–2",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR696362",
+      "version": "2025-12-25",
+      "text_status": "supplied_pdf",
+      "verified": false,
+      "archive_path": "sources/rotterdam/omgevingsplan.pdf",
+      "sha256": "263309307912d143bff571383b1a553ebcb9a5b75079dadbe5ec4969fe3aba56",
+      "pages": "15–16",
+      "source_note": "Art. 6.36 lid 1 verwijst voor uiterlijk en plaatsing naar de Welstandsnota Rotterdam 2025 of opvolger. Lid 2 noemt gebieden/gebouwen zonder welstandseisen en het oordeel van het bevoegd gezag om toch te verlenen."
+    },
+    "P3": {
+      "instrument": "Beleidsregel Parkeernormen auto en fiets Rotterdam 2025",
+      "article": "2–5; 10–15; 23",
+      "url": "https://lokaleregelgeving.overheid.nl/CVDR738708/1",
+      "version": "2025-04-30",
+      "text_status": "supplied_pdf",
+      "verified": false,
+      "archive_path": "sources/rotterdam/parkeernormen-2025.pdf",
+      "sha256": "3c449c513008d9ddd9c4e5c7aa88a694dd172e6afb2015c4c419a3bfe5a44c6f",
+      "pages": "2–5, 8",
+      "source_note": "Art. 4: geen parkeereis voor kleine projecten binnen tabel 1 (woonfunctie auto: tot 300 m² gbo). Art. 5 lid 3: eigen gebiedsparkeerregeling in het omgevingsplan gaat voor. Art. 10–12 en 13: kortingen en voorwaarden. Art. 15: alternatieve voorziening gedurende ten minste tien jaar, binnen loopafstand. Art. 23: overgangsrecht. Geen parkeerberekening in deze kaart."
+    },
+    "P17": {
+      "instrument": "Beleidsregel Parkeernormen auto en fiets Rotterdam 2025",
+      "article": "17 lid 1 b, 2–3",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2025-184867.pdf#page=6",
+      "version": "2025-04-30",
+      "text_status": "supplied_pdf",
+      "verified": false,
+      "archive_path": "sources/rotterdam/parkeernormen-2025.pdf",
+      "sha256": "3c449c513008d9ddd9c4e5c7aa88a694dd172e6afb2015c4c419a3bfe5a44c6f",
+      "pages": "6",
+      "source_note": "Lid 1 b betreft optopping, ontoereikende kortingen en onmogelijkheid om de autoparkeereis op eigen terrein of alternatief op te lossen. Lid 2 vereist onderbouwing, inclusief parkeerdruk. Lid 3 gaat over parkeervergunningen na een daadwerkelijk verleende afwijking.",
+      "excerpts": [
+        {
+          "label": "Artikel 17 (transcriptie p. 6)",
+          "url": "https://zoek.officielebekendmakingen.nl/gmb-2025-184867.pdf#page=6",
+          "text": "1. Indien de kortingen op de parkeereis, bedoeld in artikel 10, artikel 11 en artikel 12, ontoereikend zijn voor de ontwikkeling van flexwoningen of optoppingen, kan het bevoegd gezag bij het verlenen van de omgevingsvergunning geheel of gedeeltelijk afwijken van de parkeereis, bedoeld in artikel 3, eerste lid en in artikel 3, vijfde lid, als:\n\n   a. de woonontwikkeling bestaat uit StartR-flexwoningen waarbij autoparkeren op eigen terrein of in een alternatieve autoparkeervoorziening niet mogelijk is;\n\n   b. de woonontwikkeling bestaat uit een optopping, waarbij autoparkeren op eigen terrein of in een alternatieve autoparkeervoorziening niet mogelijk is.\n\n2. De ontwikkelaar levert een onderbouwing aan waarom de parkeereis met toegepaste kortingen niet op eigen terrein of in een alternatieve parkeervoorziening opgelost kan worden. In deze onderbouwing maakt de ontwikkelaar ook de gevolgen voor de parkeerdruk op straat inzichtelijk.\n\n3. Bewoners van StartR-flexwoningen en opgetopte woningen komen bij een afwijking van de parkeereis op grond van artikel 17 in aanmerking voor een parkeervergunning op straat. Het aantal uit te geven parkeervergunningen is gemaximeerd conform de parkeereis na aftrek van eventuele kortingen, verminderd met het aantal parkeerplaatsen dat op eigen terrein gerealiseerd kan worden."
+        }
+      ]
+    },
+    "POL": {
+      "instrument": "Kader Optoppen Rotterdam",
+      "article": "§1.1–1.2; §2.2; §3.2; §3.4",
+      "url": "https://rotterdamraad.bestuurlijkeinformatie.nl/Reports/Item/3729b8a5-0cca-4293-8e8a-1649dd6f3167",
+      "version": "2026-06",
+      "text_status": "supplied_pdf",
+      "verified": false,
+      "archive_path": "sources/rotterdam/kader-optoppen.pdf",
+      "sha256": "803fbfc2ad3062907806ddc481c6d80b429dfce42a53dc7f0bffba09917b7e76",
+      "pages": "4, 7, 10, 14–15",
+      "source_note": "Handreiking zonder zelfstandige rechten of plichten (p. 4). Beoogt nieuwe wooneenheden op een bestaand dak. Kwaliteit en mobiliteit zijn afwegingsaspecten."
+    },
+    "KADER": {
+      "instrument": "Kader Optoppen Rotterdam",
+      "article": "§1.1, §2.2, §3.2 (p. 4, 7, 10)",
+      "url": "https://rotterdamraad.bestuurlijkeinformatie.nl/Reports/Item/3729b8a5-0cca-4293-8e8a-1649dd6f3167",
+      "version": "2026-06",
+      "text_status": "supplied_pdf",
+      "verified": false,
+      "archive_path": "sources/rotterdam/kader-optoppen.pdf",
+      "sha256": "803fbfc2ad3062907806ddc481c6d80b429dfce42a53dc7f0bffba09917b7e76",
+      "pages": "4, 7, 10",
+      "source_note": "Schema p. 7: BOPA, wooncomplex met plat dak, niet in de genoemde erfgoedcategorieën, maximaal twee extra bouwlagen. Buiten het kader is een andere procedure nodig, niet automatisch een afwijzing. Binnen kader: participatieverslag en gebiedsspecifieke two-pager."
+    },
+    "BW": {
+      "instrument": "Burgerlijk Wetboek Boek 5",
+      "article": "5:139–140",
+      "url": "https://wetten.overheid.nl/BWBR0005288/2024-01-01#Boek5_Titeldeel9_Afdeling4_Artikel139",
+      "version": "2024-01-01",
+      "text_status": "version_from_branch_graph_not_archived",
+      "verified": false
+    },
+    "NEIGH": {
+      "instrument": "Burgerlijk Wetboek Boek 5",
+      "article": "5:37; 5:50",
+      "url": "https://wetten.overheid.nl/BWBR0005288/2024-01-01",
+      "version": "2024-01-01",
+      "text_status": "version_from_branch_graph_not_archived",
+      "verified": false
+    },
+    "BAL": {
+      "instrument": "Bal",
+      "article": "11.27; 11.37; 11.46; 11.54",
+      "url": "https://wetten.overheid.nl/BWBR0041330/2026-11-20",
+      "version": "2026-11-20",
+      "text_status": "version_from_branch_graph_not_archived",
+      "verified": false
+    },
+    "MON": {
+      "instrument": "Omgevingswet",
+      "article": "5.1 lid 1 b",
+      "url": "https://wetten.overheid.nl/BWBR0037885/2026-07-01#Artikel5.1",
+      "version": "2026-07-01",
+      "text_status": "supplied_yaml",
+      "verified": false,
+      "archive_path": "sources/national/regulation/nl/wet/omgevingswet/2026-07-01.yaml",
+      "sha256": "77923076e378536f5589c4078e681aaf5802de1d29b03f0c2c25d92d4065cc6a",
+      "excerpts": [
+        {
+          "label": "Artikel 5.1",
+          "url": "https://wetten.overheid.nl/BWBR0037885/2026-07-01#Artikel5.1",
+          "text": "1 Het is verboden zonder omgevingsvergunning de volgende activiteiten te verrichten:\n\na. een omgevingsplanactiviteit,\n\nb. een rijksmonumentenactiviteit,\n\nc. een ontgrondingsactiviteit,\n\nd. een stortingsactiviteit op zee,\n\ne. een Natura 2000-activiteit,\n\nf. een jachtgeweeractiviteit,\n\ng. een valkeniersactiviteit,\n\ntenzij het gaat om een bij algemene maatregel van bestuur aangewezen geval.\n\n2 Het is verboden zonder omgevingsvergunning de volgende activiteiten te verrichten:\n\na. een bouwactiviteit,\n\nb. een milieubelastende activiteit,\n\nc. een lozingsactiviteit op:\n\n1°. een oppervlaktewaterlichaam,\n\n2°. een zuiveringtechnisch werk,\n\nd. een wateronttrekkingsactiviteit,\n\ne. een mijnbouwlocatieactiviteit,\n\nf. een beperkingengebiedactiviteit met betrekking tot:\n\n1°. een weg,\n\n2°. een waterstaatswerk,\n\n3°. een luchthaven,\n\n4°. een hoofdspoorweg, lokale spoorweg of bijzondere spoorweg,\n\n5°. een installatie in een waterstaatswerk,\n\ng. een flora- en fauna-activiteit,\n\nvoor zover het gaat om een bij algemene maatregel van bestuur aangewezen geval."
+        }
+      ]
+    },
+    "IPLO_TECH": {
+      "instrument": "IPLO (uitleg, geen wet)",
+      "article": "Vergunning of melding technische bouwactiviteit",
+      "url": "https://iplo.nl/regelgeving/regels-voor-activiteiten/technische-bouwactiviteit/plichten/vergunning-melding-technische-bouwactiviteit/",
+      "version": null,
+      "text_status": "web_checked_not_archived",
+      "verified": false
+    },
+    "IPLO_BOPA": {
+      "instrument": "IPLO (uitleg, geen wet)",
+      "article": "Beoordelen BOPA",
+      "url": "https://iplo.nl/regelgeving/regels-voor-activiteiten/omgevingsplanactiviteit/buitenplanse-omgevingsplanactiviteit/beoordelen-bopa/",
+      "version": null,
+      "text_status": "web_checked_not_archived",
+      "verified": false
+    },
+    "DSO": {
+      "instrument": "Omgevingsloket",
+      "article": "Regels op de kaart",
+      "url": "https://omgevingswet.overheid.nl/regels-op-de-kaart/",
+      "version": null,
+      "text_status": "link_only",
+      "verified": false
+    },
+    "KADER32": {
+      "instrument": "Kader Optoppen Rotterdam",
+      "article": "§3.2",
+      "url": "https://rotterdamraad.bestuurlijkeinformatie.nl/Reports/Item/3729b8a5-0cca-4293-8e8a-1649dd6f3167",
+      "version": "2026-06",
+      "text_status": "supplied_pdf",
+      "verified": false,
+      "archive_path": "sources/rotterdam/kader-optoppen.pdf",
+      "sha256": "803fbfc2ad3062907806ddc481c6d80b429dfce42a53dc7f0bffba09917b7e76",
+      "pages": "10–11",
+      "source_note": "§3.2 Ruimtelijke kwaliteit en samenhang: ambities en uitgangspunten voor de verschijningsvorm van een optopping. Het Kader verwijst voor de criteria zelf naar de Welstandsnota Rotterdam 2025. Handreiking zonder zelfstandige rechten of plichten (p. 4); geldt alleen voor initiatieven binnen het kader."
+    },
+    "KADER22": {
+      "instrument": "Kader Optoppen Rotterdam",
+      "article": "§2.2",
+      "url": "https://rotterdamraad.bestuurlijkeinformatie.nl/Reports/Item/3729b8a5-0cca-4293-8e8a-1649dd6f3167",
+      "version": "2026-06",
+      "text_status": "supplied_pdf",
+      "verified": false,
+      "archive_path": "sources/rotterdam/kader-optoppen.pdf",
+      "sha256": "803fbfc2ad3062907806ddc481c6d80b429dfce42a53dc7f0bffba09917b7e76",
+      "pages": "6",
+      "source_note": "§2.2 Procedure: participatieverslag als aanvraagvereiste en de gebiedsspecifieke two-pager. Handreiking zonder zelfstandige rechten of plichten (p. 4); geldt alleen voor initiatieven binnen het kader."
+    },
+    "OW179": {
+      "instrument": "Omgevingswet",
+      "article": "16.15a onder c; 17.9",
+      "url": "https://wetten.overheid.nl/BWBR0037885/2026-07-01#Artikel16.15a",
+      "version": "2026-07-01",
+      "text_status": "supplied_yaml",
+      "verified": false,
+      "archive_path": "sources/national/regulation/nl/wet/omgevingswet/2026-07-01.yaml",
+      "sha256": "77923076e378536f5589c4078e681aaf5802de1d29b03f0c2c25d92d4065cc6a",
+      "excerpts": [
+        {
+          "label": "Artikel 16.15a",
+          "url": "https://wetten.overheid.nl/BWBR0037885/2026-07-01#Artikel16.15a",
+          "text": "Op grond van [artikel 16.15, eerste lid][ref1], worden in ieder geval als adviseur aangewezen:\n\na. een bestuursorgaan dat zijn bevoegdheid met toepassing van [artikel 5.16][ref2] heeft overgedragen aan een ander\nbestuursorgaan, voor zover de aanvraag betrekking heeft op de activiteit of activiteiten die bepalend zijn geweest\nvoor de aanwijzing van dat bestuursorgaan als bevoegd gezag,\n\nb. de gemeenteraad als het gaat om:\n\n1°. een aanvraag om een omgevingsvergunning voor in door de gemeenteraad aangewezen gevallen van een buitenplanse\nomgevingsplanactiviteit,\n\n2°. een verzoek om een beslissing over instemming voor in door de gemeenteraad aangewezen gevallen over een\nvoorgenomen beslissing op een aanvraag als bedoeld onder 1°, als die beslissing op grond van [artikel 16.16][ref3]\ninstemming van het college van burgemeester en wethouders behoeft,\n\nc. de gemeentelijke commissie, bedoeld in [artikel 17.9][ref4], als het gaat om:\n\n1°. een aanvraag om een omgevingsvergunning voor een rijksmonumentenactiviteit met betrekking tot een monument,\n\n2°. een aanvraag om een omgevingsvergunning voor een andere activiteit, in door de gemeenteraad aangewezen gevallen\nof als het college van burgemeester en wethouders daartoe aanleiding ziet,\n\nd. gedeputeerde staten als het gaat om een aanvraag om een omgevingsvergunning voor een\nbuitenplanse omgevingsplanactiviteit, in door hen aangewezen gevallen van een belang als bedoeld in\n[artikel 2.3, tweede lid, onder a][ref5], dat is aangegeven in een door een bestuursorgaan van de provincie\nopenbaar gemaakt document.\n\n\n[ref1]: https://wetten.overheid.nl/BWBR0037885#Artikel16.15\n[ref2]: https://wetten.overheid.nl/BWBR0037885#Artikel16.15\n[ref3]: https://wetten.overheid.nl/BWBR0037885#Artikel16.16\n[ref4]: https://wetten.overheid.nl/BWBR0037885#Artikel17.9\n[ref5]: https://wetten.overheid.nl/BWBR0037885#Artikel2.3"
+        },
+        {
+          "label": "Artikel 17.9",
+          "url": "https://wetten.overheid.nl/BWBR0037885/2026-07-01#Artikel17.9",
+          "text": "1 De gemeenteraad stelt een commissie in die in ieder geval tot taak heeft te adviseren over de aanvragen om een\nomgevingsvergunning voor een rijksmonumentenactiviteit met betrekking tot een monument. Binnen deze commissie zijn\nenkele leden deskundig op het gebied van de monumentenzorg, die in ieder geval worden betrokken bij de advisering\nover een rijksmonumentenactiviteit.\n\n2 Naast de gevallen waarin de commissie op grond van [artikel 16.15, eerste of tweede lid][ref1], als adviseur\nwordt aangewezen, kan het college van burgemeester en wethouders de commissie advies vragen over het ontwikkelen\nvan beleid voor de kwaliteit van de fysieke leefomgeving.\n\n3 De commissie baseert haar advies, voor zover van toepassing, op de omgevingsvisie, het omgevingsplan en de\nbeleidsregels, bedoeld in [artikel 4.19][ref2]. Bij een advies over een rijksmonumentenactiviteit neemt de\ncommissie de uitgangspunten, bedoeld in [artikel 5.22][ref3], in acht.\n\n4 De adviezen van de commissie zijn deugdelijk gemotiveerd en worden schriftelijk openbaar gemaakt.\n\n5 De door de commissie gehouden vergaderingen zijn openbaar. Een vergadering of een gedeelte daarvan is niet\nopenbaar in gevallen als bedoeld in [artikel 5.1, eerste lid, van de Wet open overheid][ref4] en in gevallen waarin\nhet belang van openbaarheid niet opweegt tegen de in artikel 5.1, tweede lid, van die wet genoemde belangen.\n\n6 De commissie zendt de gemeenteraad elk jaar een verslag over de door haar verrichte werkzaamheden.\n\n\n[ref1]: https://wetten.overheid.nl/BWBR0037885#Artikel16.15\n[ref2]: https://wetten.overheid.nl/BWBR0037885#Artikel4.19\n[ref3]: https://wetten.overheid.nl/BWBR0037885#Artikel5.22\n[ref4]: https://wetten.overheid.nl/BWBR0045754#Artikel5.1"
+        }
+      ]
+    }
+  },
+  "actors": {
+    "bevoegd_gezag": {
+      "name": "Bevoegd gezag",
+      "short": "bevoegd gezag",
+      "the": "het bevoegd gezag",
+      "kind": "authority"
+    },
+    "adviescommissie": {
+      "name": "Gemeentelijke adviescommissie",
+      "short": "adviescommissie",
+      "the": "de gemeentelijke adviescommissie",
+      "kind": "adviser"
+    },
+    "gemeenteraad": {
+      "name": "Gemeenteraad",
+      "short": "gemeenteraad",
+      "the": "de gemeenteraad",
+      "kind": "adviser"
+    },
+    "eigenaars": {
+      "name": "Eigenaars (vereniging van eigenaars)",
+      "short": "eigenaars",
+      "the": "de eigenaars",
+      "kind": "private"
+    },
+    "civiele_rechter": {
+      "name": "Civiele rechter",
+      "short": "rechter",
+      "the": "de civiele rechter",
+      "kind": "private"
+    }
+  },
+  "facts": [
+    {
+      "id": "demolition",
+      "label": "Wordt een deel van het bouwwerk gesloopt?",
+      "group": "Sloop",
+      "help": "",
+      "type": "boolean"
+    },
+    {
+      "id": "asbest_wordt_verwijderd",
+      "label": "Wordt bij sloop asbest verwijderd?",
+      "group": "Sloop",
+      "help": "Onbekend laten als geen onderzoek beschikbaar is.",
+      "type": "boolean"
+    },
+    {
+      "id": "sloopafval_m3",
+      "label": "Geschatte hoeveelheid sloopafval (m³)",
+      "group": "Sloop",
+      "help": "Niet-negatief; 10 m³ is niet meer dan 10 m³.",
+      "type": "number"
+    },
+    {
+      "id": "uitzondering_vierde_lid_van_toepassing",
+      "label": "Is een uitzondering uit Bbl 7.10 lid 4 vastgesteld?",
+      "group": "Sloop",
+      "help": "Alleen invullen na beoordeling van de uitzonderingsgronden; geen eigen gok.",
+      "type": "boolean"
+    },
+    {
+      "id": "verkorte_termijn_tweede_lid_van_toepassing",
+      "label": "Is een geval uit Bbl 7.10 lid 2 vastgesteld?",
+      "group": "Sloop",
+      "help": "Bijvoorbeeld na toetsing van de specifieke onderhouds- of particuliere asbestgevallen.",
+      "type": "boolean"
+    },
+    {
+      "id": "height_conflict",
+      "label": "Is overschrijding van de geldende lokale bouwhoogte vastgesteld?",
+      "group": "Ruimtelijk",
+      "help": "Gebruik de regels op de kaart en de toepasselijke meetmethode; geen algemene Rotterdamse hoogte.",
+      "type": "boolean"
+    },
+    {
+      "id": "other_plan_conflict",
+      "label": "Is een andere strijdigheid met het omgevingsplan vastgesteld?",
+      "group": "Ruimtelijk",
+      "help": "Bijvoorbeeld functie of bouwvlak. Dit is een gemelde bevinding, geen toets door de kaart.",
+      "type": "boolean"
+    },
+    {
+      "id": "parking_policy_applies",
+      "label": "Is de parkeerbeleidsregel 2025 met een resterende autoparkeereis van toepassing?",
+      "group": "Parkeren",
+      "help": "Controleer art. 2, 4 (kleine projecten), 5 lid 3 (eigen gebiedsregeling) en 23 (overgangsrecht). Geen eigen normberekening.",
+      "type": "boolean"
+    },
+    {
+      "id": "residential_optopping",
+      "label": "Betreft het woonontwikkeling met nieuwe bouwlagen op een bestaand gebouw?",
+      "group": "Project",
+      "help": "",
+      "type": "boolean"
+    },
+    {
+      "id": "new_dwellings",
+      "label": "Worden nieuwe wooneenheden op het bestaande dak gerealiseerd?",
+      "group": "Project",
+      "help": "Een uitbreiding van één bestaande woning valt buiten Kader Optoppen.",
+      "type": "boolean"
+    },
+    {
+      "id": "flat_roof_complex",
+      "label": "Betreft het een wooncomplex met een plat dak?",
+      "group": "Kader Optoppen",
+      "help": "",
+      "type": "boolean"
+    },
+    {
+      "id": "max_two_storeys",
+      "label": "Worden één of twee nieuwe bouwlagen toegevoegd?",
+      "group": "Kader Optoppen",
+      "help": "Drie of meer: andere procedure, niet automatisch verboden.",
+      "type": "boolean"
+    },
+    {
+      "id": "bopa_confirmed",
+      "label": "Is de BOPA-route voor dit initiatief vastgesteld?",
+      "group": "Kader Optoppen",
+      "help": "Niet iedere strijdigheid betekent BOPA; onderzoek eerst binnenplanse mogelijkheden.",
+      "type": "boolean"
+    },
+    {
+      "id": "other_kader_heritage",
+      "label": "Betreft het een beschermd stadsgezicht, gemeentelijk monument of wederopbouw-aandachtsgebied?",
+      "group": "Kader Optoppen",
+      "help": "",
+      "type": "boolean"
+    },
+    {
+      "id": "parking_shortfall",
+      "label": "Is een tekort volgens de toepasselijke autoparkeereis vastgesteld?",
+      "group": "Parkeren",
+      "help": "",
+      "type": "boolean"
+    },
+    {
+      "id": "discounts_insufficient",
+      "label": "Zijn de kortingen van art. 10–12 ontoereikend?",
+      "group": "Parkeren",
+      "help": "",
+      "type": "boolean"
+    },
+    {
+      "id": "onsite_impossible",
+      "label": "Is oplossen op eigen terrein niet mogelijk?",
+      "group": "Parkeren",
+      "help": "",
+      "type": "boolean"
+    },
+    {
+      "id": "alternative_impossible",
+      "label": "Is een alternatieve autoparkeervoorziening niet mogelijk?",
+      "group": "Parkeren",
+      "help": "",
+      "type": "boolean"
+    },
+    {
+      "id": "parking_justification",
+      "label": "Is een onderbouwing inclusief straatparkeerdruk beschikbaar?",
+      "group": "Parkeren",
+      "help": "Artikel 17 lid 2. Het bevoegd gezag beoordeelt de inhoud.",
+      "type": "boolean"
+    },
+    {
+      "id": "structural_evidence",
+      "label": "Is een constructieve onderbouwing beschikbaar?",
+      "group": "Technisch",
+      "help": "Beschikbaar betekent niet goedgekeurd.",
+      "type": "boolean"
+    },
+    {
+      "id": "bouwactiviteit_met_dak",
+      "label": "Is de beoogde bouwactiviteit als bouwwerk met dak gekwalificeerd?",
+      "group": "Bbl 2.25 · aanwijzing",
+      "help": "Laat afbakening bij verbouw bevestigen; geen toets van art. 2.26.",
+      "type": "boolean"
+    },
+    {
+      "id": "niet_op_grond",
+      "label": "Is criterium a (niet op de grond staand) vastgesteld?",
+      "group": "Bbl 2.25 · aanwijzing",
+      "help": "",
+      "type": "boolean"
+    },
+    {
+      "id": "hoogte_m",
+      "label": "Hoogte van de relevante bouwactiviteit (m)",
+      "group": "Bbl 2.25 · aanwijzing",
+      "help": "Juiste afbakening en meetmethode vanaf grond vereist; niet alleen de hoogte van de toegevoegde bouwlaag.",
+      "type": "number"
+    },
+    {
+      "id": "verblijfsgebied_tweede_of_hoger",
+      "label": "Is criterium c (verblijfsgebied op tweede of hogere bouwlaag) vastgesteld?",
+      "group": "Bbl 2.25 · aanwijzing",
+      "help": "",
+      "type": "boolean"
+    },
+    {
+      "id": "niet_grondgebonden_buitenruimte",
+      "label": "Is criterium d (niet op de grond gelegen buitenruimte) vastgesteld?",
+      "group": "Bbl 2.25 · aanwijzing",
+      "help": "",
+      "type": "boolean"
+    },
+    {
+      "id": "wordt_hoofdgebouw",
+      "label": "Wordt het bouwwerk door de bouwactiviteit een hoofdgebouw (e)?",
+      "group": "Bbl 2.25 · aanwijzing",
+      "help": "",
+      "type": "boolean"
+    },
+    {
+      "id": "weg_spoor_water_over_bouwwerk",
+      "label": "Loopt een weg, spoorweg of waterweg over het bouwwerk (f)?",
+      "group": "Bbl 2.25 · aanwijzing",
+      "help": "",
+      "type": "boolean"
+    },
+    {
+      "id": "gedeeltelijk_vernieuwen_veranderen_vergroten",
+      "label": "Is de activiteit als gedeeltelijk vernieuwen, veranderen of vergroten gekwalificeerd?",
+      "group": "Bbl 2.27 · lid 1 b",
+      "help": "",
+      "type": "boolean"
+    },
+    {
+      "id": "draagconstructie_wijzigt",
+      "label": "Wijzigt de draagconstructie?",
+      "group": "Bbl 2.27 · lid 1 b",
+      "help": "",
+      "type": "boolean"
+    },
+    {
+      "id": "brandcompartimentindeling_wijzigt",
+      "label": "Wijzigt de indeling in brandcompartimenten, subbrandcompartimenten of beschermde subbrandcompartimenten?",
+      "group": "Bbl 2.27 · lid 1 b",
+      "help": "",
+      "type": "boolean"
+    },
+    {
+      "id": "gevelisolatie_gevelpaneel_wijzigt_buiten_spouwuitzondering",
+      "label": "Wijzigt gevelisolatie of gevelpaneel buiten de spouwuitzondering?",
+      "group": "Bbl 2.27 · lid 1 b",
+      "help": "Bevinding volgens corpusversie 2026-09-24; recentere wetswijzigingen en juiste toepasselijkheid controleren.",
+      "type": "boolean"
+    },
+    {
+      "id": "welstand_issue",
+      "label": "Is een mogelijk welstandsbezwaar vastgesteld?",
+      "group": "Ruimtelijk",
+      "help": "",
+      "type": "boolean"
+    },
+    {
+      "id": "vve",
+      "label": "Is het gebouw gesplitst in appartementsrechten?",
+      "group": "Eigendom",
+      "help": "",
+      "type": "boolean"
+    },
+    {
+      "id": "vve_consent",
+      "label": "Is de benodigde privaatrechtelijke toestemming vastgesteld?",
+      "group": "Eigendom",
+      "help": "Dit is geen gemeentelijke toestemming.",
+      "type": "boolean"
+    },
+    {
+      "id": "national_monument",
+      "label": "Is het gebouw een rijksmonument?",
+      "group": "Erfgoed en natuur",
+      "help": "",
+      "type": "boolean"
+    },
+    {
+      "id": "ecology_risk",
+      "label": "Is mogelijke aantasting van beschermde soorten vastgesteld?",
+      "group": "Erfgoed en natuur",
+      "help": "",
+      "type": "boolean"
+    },
+    {
+      "id": "neighbour_issue",
+      "label": "Is een mogelijk effect op licht, privacy of hinder voor buren vastgesteld?",
+      "group": "Eigendom",
+      "help": "",
+      "type": "boolean"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "housing",
+      "title": "Extra woningen",
+      "regime": "Beleid",
+      "kind": "policy",
+      "sources": [
+        "POL"
+      ],
+      "description": "Optopping kan bijdragen aan woningbouw. Dit beleidsdoel geeft geen recht op een vergunning.",
+      "when": {
+        "fact": "new_dwellings",
+        "equals": true
+      },
+      "authority": null,
+      "verified": false
+    },
+    {
+      "id": "kader",
+      "title": "Kader Optoppen",
+      "regime": "Beleid",
+      "kind": "policy",
+      "sources": [
+        "KADER"
+      ],
+      "description": "Handreiking voor nieuwe wooneenheden via BOPA op een plat wooncomplex, maximaal twee lagen, buiten de aangewezen erfgoedgebieden. Geen directe juridische werking; buiten het kader betekent niet verboden.",
+      "when": {
+        "all": [
+          {
+            "fact": "new_dwellings",
+            "equals": true
+          },
+          {
+            "fact": "flat_roof_complex",
+            "equals": true
+          },
+          {
+            "fact": "max_two_storeys",
+            "equals": true
+          },
+          {
+            "fact": "bopa_confirmed",
+            "equals": true
+          },
+          {
+            "fact": "national_monument",
+            "equals": false
+          },
+          {
+            "fact": "other_kader_heritage",
+            "equals": false
+          }
+        ]
+      },
+      "authority": "Gemeente Rotterdam",
+      "verified": false
+    },
+    {
+      "id": "technical",
+      "title": "Technische bouwactiviteit",
+      "regime": "Techniek",
+      "kind": "route",
+      "sources": [
+        "OW5",
+        "B25",
+        "B27",
+        "IPLO_TECH"
+      ],
+      "description": "Afzonderlijke vergunning- of meldingsroute; artikelen 2.25–2.27 moeten samen worden beoordeeld.",
+      "when": {
+        "all": []
+      },
+      "authority": null,
+      "verified": false
+    },
+    {
+      "id": "designation",
+      "title": "Aanwijzing Bbl 2.25",
+      "regime": "Techniek",
+      "kind": "engine",
+      "sources": [
+        "B25",
+        "IPLO_TECH"
+      ],
+      "description": "Concept-deeluitkomst: dakroute en aanwijzingscriteria a–f. Geen eindconclusie over vergunningplicht.",
+      "when": {
+        "all": []
+      },
+      "authority": null,
+      "verified": false,
+      "engine_output": "bbl_225_aanwijzingscriterium_met_dak"
+    },
+    {
+      "id": "exception",
+      "title": "Uitzondering Bbl 2.27 lid 1 b",
+      "regime": "Techniek",
+      "kind": "engine",
+      "sources": [
+        "B27"
+      ],
+      "description": "Concept-deeluitkomst bij art. 2.25. Andere uitzonderingen en art. 2.26 blijven afzonderlijk open.",
+      "when": {
+        "output": "bbl_225_aanwijzingscriterium_met_dak",
+        "equals": true
+      },
+      "authority": null,
+      "verified": false,
+      "engine_output": "bbl_227_lid1b_uitzonderingsvoorwaarden"
+    },
+    {
+      "id": "structure",
+      "title": "Constructieve veiligheid",
+      "regime": "Techniek",
+      "kind": "evidence",
+      "sources": [
+        "B59",
+        "BKL3"
+      ],
+      "description": "Een berekening moet inhoudelijk worden beoordeeld; het bestaan ervan is geen bewijs van naleving.",
+      "when": {
+        "all": []
+      },
+      "authority": "Constructeur / bevoegd gezag",
+      "verified": false,
+      "reported_fact": "structural_evidence"
+    },
+    {
+      "id": "spatial",
+      "title": "Omgevingsplanactiviteit",
+      "regime": "Ruimtelijk",
+      "kind": "route",
+      "sources": [
+        "OW5",
+        "R627"
+      ],
+      "description": "Afzonderlijke ruimtelijke route; toepassingsbereik en uitzonderingen controleren.",
+      "when": {
+        "all": []
+      },
+      "authority": null,
+      "verified": false
+    },
+    {
+      "id": "height",
+      "title": "Lokale bouwhoogte",
+      "regime": "Ruimtelijk",
+      "kind": "reported",
+      "sources": [
+        "R631",
+        "DSO"
+      ],
+      "description": "Locatiegebonden hoogte is geen uniform getal. De kaart gebruikt een gemelde bevinding, niet een eigen juridische toets.",
+      "when": {
+        "all": []
+      },
+      "authority": null,
+      "verified": false
+    },
+    {
+      "id": "bopa",
+      "title": "Buitenplanse route / ETFAL",
+      "regime": "Ruimtelijk",
+      "kind": "discretion",
+      "sources": [
+        "R631",
+        "BOPA",
+        "IPLO_BOPA"
+      ],
+      "description": "Bij vastgestelde strijdigheid: onderzoek binnenplanse mogelijkheden en zo nodig BOPA of planwijziging. ETFAL en overige instructieregels zijn niet berekend.",
+      "when": {
+        "any": [
+          {
+            "fact": "height_conflict",
+            "equals": true
+          },
+          {
+            "fact": "other_plan_conflict",
+            "equals": true
+          },
+          {
+            "fact": "bopa_confirmed",
+            "equals": true
+          }
+        ]
+      },
+      "authority": "Bevoegd gezag",
+      "verified": false,
+      "judgement": {
+        "decides": [
+          "bevoegd_gezag"
+        ],
+        "advised_by": [
+          "gemeenteraad"
+        ],
+        "adviser_source": "OW179",
+        "adviser_note": "De gemeenteraad is adviseur in door de raad aangewezen gevallen van een buitenplanse omgevingsplanactiviteit (Omgevingswet art. 16.15a onder b). Of dit plan daaronder valt, staat niet in de bronnen hier.",
+        "basis": "BOPA",
+        "note": "De aanhalingen uit het Kader Optoppen gelden alleen voor initiatieven binnen dat kader; het Kader is een handreiking zonder zelfstandige rechten of plichten.",
+        "assumes": "Het bevoegd gezag weegt de aanvraag op de gebruikelijke manier, met het oog op een evenwichtige toedeling van functies aan locaties.",
+        "criteria": [
+          {
+            "id": "b_evenwichtig",
+            "source": "BOPA",
+            "pages": null,
+            "quote": "Voor zover een aanvraag om een omgevingsvergunning betrekking heeft op een buitenplanse omgevingsplanactiviteit, wordt de omgevingsvergunning alleen verleend met het oog op een evenwichtige toedeling van functies aan locaties.",
+            "ask": null
+          },
+          {
+            "id": "b_bezonning",
+            "source": "KADER32",
+            "pages": "10",
+            "quote": "Het initiatief dient te voldoen aan Afwegingskader bezonning.",
+            "ask": "Voldoet uw plan aan het Afwegingskader bezonning?"
+          },
+          {
+            "id": "b_participatie",
+            "source": "KADER22",
+            "pages": "6",
+            "quote": "Voor het verkrijgen van een omgevingsvergunning moet worden aangegeven of er is geparticipeerd, dat is een aanvraagvereiste. Het indienen van een participatieverslag is hier onderdeel van.",
+            "ask": "Heeft u geparticipeerd en is er een participatieverslag?"
+          },
+          {
+            "id": "b_twopager",
+            "source": "KADER22",
+            "pages": "6",
+            "quote": "Deze afstemming gebeurt tijdens het opstellen van de gebiedsspecifieke two-pager die door de initiatiefnemer wordt aangeleverd.",
+            "ask": "Is de gebiedsspecifieke two-pager opgesteld?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "parking",
+      "title": "Autoparkeereis",
+      "regime": "Parkeren",
+      "kind": "reported",
+      "sources": [
+        "P3"
+      ],
+      "description": "Een gemeld tekort na toepassing van de juiste norm, vrijstellingen, gebiedsregeling en kortingen; de kaart berekent geen parkeerplaatsen.",
+      "when": {
+        "fact": "parking_policy_applies",
+        "equals": true
+      },
+      "authority": null,
+      "verified": false
+    },
+    {
+      "id": "parking_deviation",
+      "title": "Afwijking autoparkeereis",
+      "regime": "Parkeren",
+      "kind": "discretion",
+      "sources": [
+        "P17"
+      ],
+      "description": "Artikel 17 kan onder voorwaarden ruimte bieden. Onderbouwing en gevolgen voor straatparkeren zijn nodig. Geen automatische afwijking.",
+      "when": {
+        "all": []
+      },
+      "authority": "Bevoegd gezag",
+      "verified": false,
+      "engine_output": "art17_optopping_voorwaarden_gemeld",
+      "judgement": {
+        "decides": [
+          "bevoegd_gezag"
+        ],
+        "advised_by": [],
+        "adviser_source": null,
+        "adviser_note": "",
+        "basis": "P17",
+        "note": "",
+        "assumes": "Het bevoegd gezag beoordeelt de onderbouwing van de ontwikkelaar op de gebruikelijke manier.",
+        "criteria": [
+          {
+            "id": "p_kan",
+            "source": "P17",
+            "pages": null,
+            "quote": "kan het bevoegd gezag bij het verlenen van de omgevingsvergunning geheel of gedeeltelijk afwijken van de parkeereis",
+            "ask": null
+          },
+          {
+            "id": "p_onderbouwing",
+            "source": "P17",
+            "pages": null,
+            "quote": "De ontwikkelaar levert een onderbouwing aan waarom de parkeereis met toegepaste kortingen niet op eigen terrein of in een alternatieve parkeervoorziening opgelost kan worden.",
+            "ask": null
+          },
+          {
+            "id": "p_parkeerdruk",
+            "source": "P17",
+            "pages": null,
+            "quote": "In deze onderbouwing maakt de ontwikkelaar ook de gevolgen voor de parkeerdruk op straat inzichtelijk.",
+            "ask": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "parking_justification",
+      "title": "Onderbouwing parkeerafwijking",
+      "regime": "Parkeren",
+      "kind": "engine",
+      "sources": [
+        "P17"
+      ],
+      "description": "Artikel 17 lid 2: beschikbaarheid van de onderbouwing inclusief straatparkeerdruk; geen inhoudelijke goedkeuring.",
+      "when": {
+        "output": "art17_optopping_voorwaarden_gemeld",
+        "equals": true
+      },
+      "authority": null,
+      "verified": false,
+      "engine_output": "art17_onderbouwing_gemeld"
+    },
+    {
+      "id": "welstand",
+      "title": "Welstand",
+      "regime": "Ruimtelijk",
+      "kind": "open_norm",
+      "sources": [
+        "R636"
+      ],
+      "description": "Uiterlijk en plaatsing vragen beoordeling; art. 6.36 lid 2 bevat uitzonderingen.",
+      "when": {
+        "all": []
+      },
+      "authority": "Bevoegd gezag",
+      "verified": false,
+      "judgement": {
+        "decides": [
+          "bevoegd_gezag"
+        ],
+        "advised_by": [
+          "adviescommissie"
+        ],
+        "adviser_source": "OW179",
+        "adviser_note": "De commissie is in ieder geval adviseur in door de gemeenteraad aangewezen gevallen of als het college daartoe aanleiding ziet (Omgevingswet art. 16.15a onder c). Of Rotterdam welstand heeft aangewezen, staat niet in de bronnen hier.",
+        "basis": "R636",
+        "note": "De criteria zelf staan in de Welstandsnota Rotterdam 2025; die is hier niet opgenomen. Art. 6.36 lid 2 bevat uitzonderingen op deze toets. De aanhalingen uit het Kader Optoppen gelden alleen voor initiatieven binnen dat kader; het Kader is een handreiking zonder zelfstandige rechten of plichten.",
+        "assumes": "Het bevoegd gezag toetst aan redelijke eisen van welstand en past de criteria van de Welstandsnota Rotterdam 2025 op de gebruikelijke manier toe.",
+        "criteria": [
+          {
+            "id": "w_norm",
+            "source": "R636",
+            "pages": "15",
+            "quote": "Een omgevingsvergunning zoals bedoeld in artikel 6.27 wordt alleen verleend als het uiterlijk of de plaatsing van het bouwwerk, met uitzondering van een tijdelijk bouwwerk dat geen seizoensgebonden bouwwerk is, zowel op zichzelf beschouwd als in verband met de omgeving of de te verwachten ontwikkeling daarvan, niet in strijd is met redelijke eisen van welstand, beoordeeld volgens de criteria van de Welstandsnota Rotterdam 2025 - Kwaliteit voor de toekomst of de rechtsopvolger(s) daarvan.",
+            "ask": null
+          },
+          {
+            "id": "w_ondergeschikt",
+            "source": "KADER32",
+            "pages": "11",
+            "quote": "Integrale dakopbouwen vormen een ondergeschikte toevoeging aan het onderliggende gebouw en wordt in samenhang daarmee ontworpen.",
+            "ask": "Is uw optopping ondergeschikt aan het bestaande gebouw en in samenhang daarmee ontworpen?"
+          },
+          {
+            "id": "w_aansluiting",
+            "source": "KADER32",
+            "pages": "11",
+            "quote": "Resultaat: de verschijningsvorm van de optopper sluit hierbij aan of reageert op een samenhangende wijze op de architectonische eenheid en de omgeving.",
+            "ask": "Sluit de vorm van uw optopping aan op het bestaande gebouw en de omgeving?"
+          },
+          {
+            "id": "w_materiaal",
+            "source": "KADER32",
+            "pages": "11",
+            "quote": "Bouwwerken zijn in stijl en verhoudingen consequent uitgevoerd, waarbij materiaalgebruik, kleur en detaillering het ontwerpidee volgen en het karakter van het bouwwerk ondersteunen.",
+            "ask": "Volgen materiaal, kleur en detaillering consequent het ontwerpidee?"
+          },
+          {
+            "id": "w_ensemble",
+            "source": "KADER32",
+            "pages": "10",
+            "quote": "Voor optopinitiatieven binnen ensembles geldt dat de eerste dakopbouw binnen een ensemble leidend is voor de ruimtelijke inpassing en het ontwerp van latere initiatieven binnen datzelfde ensemble.",
+            "ask": "Als uw gebouw bij een ensemble hoort waar al een dakopbouw staat: volgt uw ontwerp die eerste dakopbouw?"
+          },
+          {
+            "id": "w_criteria",
+            "source": "KADER32",
+            "pages": "11",
+            "quote": "Ontwerp volgt de vaste criteria uit de Welstandsnota Rotterdam (2025), aangevuld met de gebiedscriteria die op de betreffende locatie gelden.",
+            "ask": "Is het ontwerp naast de vaste criteria en de gebiedscriteria van de Welstandsnota gelegd?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "demolition",
+      "title": "Sloopmelding",
+      "regime": "Sloop",
+      "kind": "engine",
+      "sources": [
+        "B7"
+      ],
+      "description": "Concept-uitkomst uit Bbl 7.10 lid 1–5: of een sloopmelding nodig is. Geen oordeel over de melding zelf.",
+      "when": {
+        "fact": "demolition",
+        "equals": true
+      },
+      "authority": null,
+      "verified": false,
+      "engine_output": "sloopmelding_vereist"
+    },
+    {
+      "id": "schedule",
+      "title": "Meldtermijn en planning",
+      "regime": "Sloop",
+      "kind": "procedure",
+      "sources": [
+        "B7"
+      ],
+      "description": "De gewone termijn of verkorte termijn; een afwijking op grond van lid 3 is aan het bevoegd gezag. Alleen tonen bij een vereiste melding.",
+      "when": {
+        "all": [
+          {
+            "fact": "demolition",
+            "equals": true
+          },
+          {
+            "output": "sloopmelding_vereist",
+            "equals": true
+          }
+        ]
+      },
+      "authority": "Bevoegd gezag",
+      "verified": false,
+      "engine_output": "minimale_meldtermijn_weken"
+    },
+    {
+      "id": "vve",
+      "title": "Appartementsrechten",
+      "regime": "Eigendom",
+      "kind": "private",
+      "sources": [
+        "BW"
+      ],
+      "description": "Privaatrechtelijke besluitvorming en eventuele wijziging splitsingsakte; geen vervanging van een vergunning.",
+      "when": {
+        "fact": "vve",
+        "equals": true
+      },
+      "authority": "Eigenaars / notaris / rechter",
+      "verified": false,
+      "judgement": {
+        "decides": [
+          "eigenaars",
+          "civiele_rechter"
+        ],
+        "advised_by": [],
+        "adviser_source": null,
+        "adviser_note": "",
+        "basis": "BW",
+        "note": "Geen besluit van de gemeente. De tekst van de bron is niet opgenomen, dus hier staan geen criteria.",
+        "assumes": "De eigenaars besluiten volgens de regels van hun vereniging; bij een geschil oordeelt de civiele rechter op de gebruikelijke manier.",
+        "criteria": []
+      }
+    },
+    {
+      "id": "heritage",
+      "title": "Rijksmonument",
+      "regime": "Erfgoed en natuur",
+      "kind": "route",
+      "sources": [
+        "MON"
+      ],
+      "description": "Aanvullende beoordeling bij een rijksmonument; toepasselijke uitzonderingen niet gemodelleerd.",
+      "when": {
+        "fact": "national_monument",
+        "equals": true
+      },
+      "authority": null,
+      "verified": false
+    },
+    {
+      "id": "ecology",
+      "title": "Beschermde soorten",
+      "regime": "Erfgoed en natuur",
+      "kind": "evidence",
+      "sources": [
+        "BAL"
+      ],
+      "description": "Ecologisch onderzoek en eventuele afzonderlijke route; aantasting niet door de kaart bepaald.",
+      "when": {
+        "fact": "ecology_risk",
+        "equals": true
+      },
+      "authority": null,
+      "verified": false
+    },
+    {
+      "id": "neighbours",
+      "title": "Burenbelangen",
+      "regime": "Eigendom",
+      "kind": "open_norm",
+      "sources": [
+        "NEIGH",
+        "BOPA"
+      ],
+      "description": "Privaatrechtelijke hinder/privacy en ruimtelijke beoordeling zijn afzonderlijke vragen.",
+      "when": {
+        "fact": "neighbour_issue",
+        "equals": true
+      },
+      "authority": "Bevoegd gezag / civiele rechter",
+      "verified": false,
+      "judgement": {
+        "decides": [
+          "civiele_rechter"
+        ],
+        "advised_by": [],
+        "adviser_source": null,
+        "adviser_note": "",
+        "basis": "NEIGH",
+        "note": "Een geschil tussen buren is aan de civiele rechter. De tekst van de bron is niet opgenomen, dus hier staan geen criteria. De ruimtelijke afweging staat bij de buitenplanse route.",
+        "assumes": "De civiele rechter beoordeelt het geschil op de gebruikelijke manier.",
+        "criteria": []
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "r01",
+      "a": "housing",
+      "b": "height",
+      "type": "policy_tension",
+      "sources": [
+        "POL",
+        "R631",
+        "DSO"
+      ],
+      "reason": "Het woningbouwdoel kan op gespannen voet staan met een vastgestelde lokale hoogteoverschrijding.",
+      "when": {
+        "fact": "height_conflict",
+        "equals": true
+      },
+      "authority": null,
+      "verified": false
+    },
+    {
+      "id": "r02",
+      "a": "spatial",
+      "b": "bopa",
+      "type": "depends_on",
+      "sources": [
+        "R631",
+        "BOPA",
+        "IPLO_BOPA"
+      ],
+      "reason": "Bij strijdigheid moet de toepasselijke afwijkingsroute worden onderzocht; dit is geen automatisch BOPA-recht.",
+      "when": {
+        "any": [
+          {
+            "fact": "height_conflict",
+            "equals": true
+          },
+          {
+            "fact": "other_plan_conflict",
+            "equals": true
+          }
+        ]
+      },
+      "authority": null,
+      "verified": false
+    },
+    {
+      "id": "r15",
+      "a": "bopa",
+      "b": "kader",
+      "type": "depends_on",
+      "sources": [
+        "KADER",
+        "BOPA"
+      ],
+      "reason": "Alleen de in §2.2 beschreven BOPA-projecten vallen binnen de handreiking. Participatieverslag en gebiedsspecifieke two-pager worden daar gevraagd. Andere projecten volgen een andere procedure.",
+      "when": {
+        "all": []
+      },
+      "authority": null,
+      "verified": false
+    },
+    {
+      "id": "r03",
+      "a": "housing",
+      "b": "parking",
+      "type": "policy_tension",
+      "sources": [
+        "POL",
+        "P3"
+      ],
+      "reason": "Meer woningen en een vastgesteld parkeertekort kunnen verschillende belangen oproepen.",
+      "when": {
+        "fact": "parking_shortfall",
+        "equals": true
+      },
+      "authority": null,
+      "verified": false
+    },
+    {
+      "id": "r04",
+      "a": "parking_deviation",
+      "b": "parking",
+      "type": "discretion",
+      "sources": [
+        "P17",
+        "P3"
+      ],
+      "reason": "Art. 17 lid 1 b: gemelde voorwaarden bepalen of de afwijkingsroute onderzocht wordt. Lid 2 vereist een onderbouwing van de onmogelijkheid en straatparkeerdruk. Alleen het bevoegd gezag beslist of en in welke mate.",
+      "when": {
+        "output": "art17_optopping_voorwaarden_gemeld",
+        "equals": true
+      },
+      "authority": "Bevoegd gezag",
+      "verified": false
+    },
+    {
+      "id": "r16",
+      "a": "parking_deviation",
+      "b": "parking_justification",
+      "type": "depends_on",
+      "sources": [
+        "P17"
+      ],
+      "reason": "Voor de afwijkingsroute is een onderbouwing met gevolgen voor straatparkeren vereist; de inhoudelijke beoordeling blijft open.",
+      "when": {
+        "output": "art17_optopping_voorwaarden_gemeld",
+        "equals": true
+      },
+      "authority": null,
+      "verified": false
+    },
+    {
+      "id": "r05",
+      "a": "technical",
+      "b": "spatial",
+      "type": "cumulative",
+      "sources": [
+        "OW5",
+        "B25",
+        "R627"
+      ],
+      "reason": "Twee afzonderlijke beoordelingsroutes; de ene uitkomst beslist niet over de andere.",
+      "when": {
+        "all": []
+      },
+      "authority": null,
+      "verified": false
+    },
+    {
+      "id": "r06",
+      "a": "technical",
+      "b": "structure",
+      "type": "depends_on",
+      "sources": [
+        "BKL3",
+        "B59"
+      ],
+      "reason": "Inhoudelijke technische beoordeling vraagt constructieve onderbouwing; beschikbaarheid is geen goedkeuring.",
+      "when": {
+        "all": []
+      },
+      "authority": null,
+      "verified": false
+    },
+    {
+      "id": "r07",
+      "a": "schedule",
+      "b": "demolition",
+      "type": "depends_on",
+      "sources": [
+        "B7"
+      ],
+      "reason": "Als de engine een meldplicht aangeeft, wordt de termijn relevant. Zonder uitkomst blijft de relatie mogelijk.",
+      "when": {
+        "output": "sloopmelding_vereist",
+        "equals": true
+      },
+      "authority": null,
+      "verified": false
+    },
+    {
+      "id": "r08",
+      "a": "housing",
+      "b": "vve",
+      "type": "policy_tension",
+      "sources": [
+        "POL",
+        "BW"
+      ],
+      "reason": "Een publiek woningbouwdoel kan botsen met ontbrekende private toestemming.",
+      "when": {
+        "all": [
+          {
+            "fact": "vve",
+            "equals": true
+          },
+          {
+            "fact": "vve_consent",
+            "equals": false
+          }
+        ]
+      },
+      "authority": null,
+      "verified": false
+    },
+    {
+      "id": "r09",
+      "a": "housing",
+      "b": "welstand",
+      "type": "policy_tension",
+      "sources": [
+        "POL",
+        "R636"
+      ],
+      "reason": "Een concreet welstandsbezwaar kan aanleiding geven tot aanpassing of beoordeling.",
+      "when": {
+        "fact": "welstand_issue",
+        "equals": true
+      },
+      "authority": null,
+      "verified": false
+    },
+    {
+      "id": "r10",
+      "a": "heritage",
+      "b": "welstand",
+      "type": "reinforces",
+      "sources": [
+        "MON",
+        "R636"
+      ],
+      "reason": "Erfgoed- en welstandsbelangen kunnen elkaar ondersteunen; toetsingskaders blijven afzonderlijk.",
+      "when": {
+        "fact": "national_monument",
+        "equals": true
+      },
+      "authority": null,
+      "verified": false
+    },
+    {
+      "id": "r11",
+      "a": "housing",
+      "b": "ecology",
+      "type": "policy_tension",
+      "sources": [
+        "POL",
+        "BAL"
+      ],
+      "reason": "Een vastgesteld mogelijk effect op beschermde soorten vraagt onderzoek, los van het woningbouwdoel.",
+      "when": {
+        "fact": "ecology_risk",
+        "equals": true
+      },
+      "authority": null,
+      "verified": false
+    },
+    {
+      "id": "r12",
+      "a": "bopa",
+      "b": "neighbours",
+      "type": "reinforces",
+      "sources": [
+        "BOPA",
+        "NEIGH"
+      ],
+      "reason": "Burenbelangen kunnen ook bij ruimtelijke belangenafweging relevant zijn; publiek- en privaatrecht blijven gescheiden.",
+      "when": {
+        "fact": "neighbour_issue",
+        "equals": true
+      },
+      "authority": null,
+      "verified": false
+    },
+    {
+      "id": "r13",
+      "a": "technical",
+      "b": "designation",
+      "type": "depends_on",
+      "sources": [
+        "B25",
+        "OW5"
+      ],
+      "reason": "De dakroute is één deel van de technische beoordeling; andere routes blijven open.",
+      "when": {
+        "all": []
+      },
+      "authority": null,
+      "verified": false
+    },
+    {
+      "id": "r14",
+      "a": "exception",
+      "b": "designation",
+      "type": "depends_on",
+      "sources": [
+        "B25",
+        "B27"
+      ],
+      "reason": "Bij aanwijzing onder art. 2.25 moet ook de uitzondering worden beoordeeld. Dit is slechts lid 1 b, geen complete vrijstelling.",
+      "when": {
+        "output": "bbl_225_aanwijzingscriterium_met_dak",
+        "equals": true
+      },
+      "authority": null,
+      "verified": false
+    },
+    {
+      "id": "r17",
+      "a": "welstand",
+      "b": "spatial",
+      "type": "depends_on",
+      "sources": [
+        "R636",
+        "R627"
+      ],
+      "reason": "Art. 6.36 lid 1: de omgevingsvergunning van art. 6.27 wordt alleen verleend als uiterlijk en plaatsing niet in strijd zijn met redelijke eisen van welstand. Welstand is dus een toets binnen de omgevingsplanactiviteit.",
+      "when": {
+        "all": []
+      },
+      "authority": null,
+      "verified": false
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "overlap",
+      "label": "A · Zes woningen, meerdere knelpunten",
+      "description": "Fictief plan; hoogte- en parkeertekort zijn gemelde bevindingen.",
+      "facts": {
+        "demolition": true,
+        "asbest_wordt_verwijderd": false,
+        "sloopafval_m3": 12,
+        "uitzondering_vierde_lid_van_toepassing": false,
+        "verkorte_termijn_tweede_lid_van_toepassing": false,
+        "height_conflict": true,
+        "other_plan_conflict": false,
+        "parking_policy_applies": true,
+        "residential_optopping": true,
+        "new_dwellings": true,
+        "flat_roof_complex": true,
+        "max_two_storeys": true,
+        "bopa_confirmed": true,
+        "other_kader_heritage": false,
+        "parking_shortfall": true,
+        "discounts_insufficient": true,
+        "onsite_impossible": true,
+        "alternative_impossible": true,
+        "parking_justification": false,
+        "structural_evidence": false,
+        "bouwactiviteit_met_dak": true,
+        "niet_op_grond": false,
+        "hoogte_m": 17,
+        "verblijfsgebied_tweede_of_hoger": true,
+        "niet_grondgebonden_buitenruimte": false,
+        "wordt_hoofdgebouw": false,
+        "weg_spoor_water_over_bouwwerk": false,
+        "gedeeltelijk_vernieuwen_veranderen_vergroten": true,
+        "draagconstructie_wijzigt": true,
+        "brandcompartimentindeling_wijzigt": true,
+        "gevelisolatie_gevelpaneel_wijzigt_buiten_spouwuitzondering": false,
+        "welstand_issue": true,
+        "vve": true,
+        "vve_consent": false,
+        "national_monument": false,
+        "ecology_risk": true,
+        "neighbour_issue": true
+      },
+      "fixture": {
+        "B7": {
+          "sloopmelding_vereist": true,
+          "minimale_meldtermijn_weken": 4
+        },
+        "B25": {
+          "bbl_225_aanwijzingscriterium_met_dak": true
+        },
+        "B27": {
+          "bbl_227_lid1b_uitzonderingsvoorwaarden": false
+        },
+        "P17": {
+          "art17_optopping_voorwaarden_gemeld": true,
+          "art17_onderbouwing_gemeld": false
+        }
+      },
+      "estimates": {
+        "w_ondergeschikt": true,
+        "w_aansluiting": false,
+        "w_materiaal": true,
+        "w_ensemble": true,
+        "w_criteria": true,
+        "b_bezonning": true,
+        "b_participatie": true,
+        "b_twopager": true
+      }
+    },
+    {
+      "id": "boundary",
+      "label": "B · Binnen hoogte, exact 10 m³",
+      "description": "Fictief plan; exact de sloopafvalgrens, geen vastgestelde parkeerstrijdigheid.",
+      "facts": {
+        "demolition": true,
+        "asbest_wordt_verwijderd": false,
+        "sloopafval_m3": 10,
+        "uitzondering_vierde_lid_van_toepassing": false,
+        "verkorte_termijn_tweede_lid_van_toepassing": false,
+        "height_conflict": false,
+        "other_plan_conflict": false,
+        "parking_policy_applies": true,
+        "residential_optopping": true,
+        "new_dwellings": true,
+        "flat_roof_complex": true,
+        "max_two_storeys": true,
+        "bopa_confirmed": false,
+        "other_kader_heritage": false,
+        "parking_shortfall": false,
+        "discounts_insufficient": null,
+        "onsite_impossible": null,
+        "alternative_impossible": null,
+        "parking_justification": null,
+        "structural_evidence": true,
+        "bouwactiviteit_met_dak": true,
+        "niet_op_grond": false,
+        "hoogte_m": 14,
+        "verblijfsgebied_tweede_of_hoger": true,
+        "niet_grondgebonden_buitenruimte": false,
+        "wordt_hoofdgebouw": false,
+        "weg_spoor_water_over_bouwwerk": false,
+        "gedeeltelijk_vernieuwen_veranderen_vergroten": true,
+        "draagconstructie_wijzigt": true,
+        "brandcompartimentindeling_wijzigt": true,
+        "gevelisolatie_gevelpaneel_wijzigt_buiten_spouwuitzondering": false,
+        "welstand_issue": false,
+        "vve": true,
+        "vve_consent": true,
+        "national_monument": false,
+        "ecology_risk": false,
+        "neighbour_issue": false
+      },
+      "fixture": {
+        "B7": {
+          "sloopmelding_vereist": false,
+          "minimale_meldtermijn_weken": 4
+        },
+        "B25": {
+          "bbl_225_aanwijzingscriterium_met_dak": true
+        },
+        "B27": {
+          "bbl_227_lid1b_uitzonderingsvoorwaarden": false
+        },
+        "P17": {
+          "art17_optopping_voorwaarden_gemeld": false,
+          "art17_onderbouwing_gemeld": {
+            "missing": [
+              {
+                "name": "parking_justification"
+              }
+            ]
+          }
+        }
+      },
+      "estimates": {
+        "w_ondergeschikt": true,
+        "w_aansluiting": true,
+        "w_materiaal": true,
+        "w_ensemble": true,
+        "w_criteria": true,
+        "b_bezonning": true,
+        "b_participatie": true,
+        "b_twopager": true
+      }
+    },
+    {
+      "id": "unknown",
+      "label": "C · Onvolledig plan",
+      "description": "Fictief plan; onbekende feiten blijven zichtbaar.",
+      "facts": {
+        "demolition": true,
+        "asbest_wordt_verwijderd": null,
+        "sloopafval_m3": 10,
+        "uitzondering_vierde_lid_van_toepassing": false,
+        "verkorte_termijn_tweede_lid_van_toepassing": false,
+        "height_conflict": null,
+        "other_plan_conflict": null,
+        "parking_policy_applies": null,
+        "residential_optopping": null,
+        "new_dwellings": null,
+        "flat_roof_complex": null,
+        "max_two_storeys": null,
+        "bopa_confirmed": null,
+        "other_kader_heritage": null,
+        "parking_shortfall": null,
+        "discounts_insufficient": null,
+        "onsite_impossible": null,
+        "alternative_impossible": null,
+        "parking_justification": null,
+        "structural_evidence": null,
+        "bouwactiviteit_met_dak": null,
+        "niet_op_grond": false,
+        "hoogte_m": 17,
+        "verblijfsgebied_tweede_of_hoger": true,
+        "niet_grondgebonden_buitenruimte": false,
+        "wordt_hoofdgebouw": false,
+        "weg_spoor_water_over_bouwwerk": false,
+        "gedeeltelijk_vernieuwen_veranderen_vergroten": true,
+        "draagconstructie_wijzigt": null,
+        "brandcompartimentindeling_wijzigt": false,
+        "gevelisolatie_gevelpaneel_wijzigt_buiten_spouwuitzondering": false,
+        "welstand_issue": null,
+        "vve": null,
+        "vve_consent": null,
+        "national_monument": null,
+        "ecology_risk": null,
+        "neighbour_issue": null
+      },
+      "fixture": {
+        "B7": {
+          "sloopmelding_vereist": {
+            "missing": [
+              {
+                "name": "asbest_wordt_verwijderd"
+              }
+            ]
+          },
+          "minimale_meldtermijn_weken": 4
+        },
+        "B25": {
+          "bbl_225_aanwijzingscriterium_met_dak": {
+            "missing": [
+              {
+                "name": "bouwactiviteit_met_dak"
+              }
+            ]
+          }
+        },
+        "B27": {
+          "bbl_227_lid1b_uitzonderingsvoorwaarden": {
+            "missing": [
+              {
+                "name": "draagconstructie_wijzigt"
+              }
+            ]
+          }
+        }
+      },
+      "estimates": {
+        "w_ondergeschikt": true,
+        "w_aansluiting": true,
+        "w_materiaal": true,
+        "w_ensemble": true,
+        "w_criteria": true,
+        "b_bezonning": true,
+        "b_participatie": false,
+        "b_twopager": true
+      }
+    },
+    {
+      "id": "heritage",
+      "label": "D · Erfgoed en asbest",
+      "description": "Fictief plan; asbest en erfgoed, parkeerroute nog onbekend.",
+      "facts": {
+        "demolition": true,
+        "asbest_wordt_verwijderd": true,
+        "sloopafval_m3": 0,
+        "uitzondering_vierde_lid_van_toepassing": false,
+        "verkorte_termijn_tweede_lid_van_toepassing": false,
+        "height_conflict": false,
+        "other_plan_conflict": true,
+        "parking_policy_applies": true,
+        "residential_optopping": true,
+        "new_dwellings": true,
+        "flat_roof_complex": true,
+        "max_two_storeys": true,
+        "bopa_confirmed": true,
+        "other_kader_heritage": false,
+        "parking_shortfall": null,
+        "discounts_insufficient": null,
+        "onsite_impossible": null,
+        "alternative_impossible": null,
+        "parking_justification": null,
+        "structural_evidence": null,
+        "bouwactiviteit_met_dak": true,
+        "niet_op_grond": false,
+        "hoogte_m": 16,
+        "verblijfsgebied_tweede_of_hoger": true,
+        "niet_grondgebonden_buitenruimte": false,
+        "wordt_hoofdgebouw": false,
+        "weg_spoor_water_over_bouwwerk": false,
+        "gedeeltelijk_vernieuwen_veranderen_vergroten": true,
+        "draagconstructie_wijzigt": true,
+        "brandcompartimentindeling_wijzigt": true,
+        "gevelisolatie_gevelpaneel_wijzigt_buiten_spouwuitzondering": false,
+        "welstand_issue": true,
+        "vve": false,
+        "vve_consent": null,
+        "national_monument": true,
+        "ecology_risk": true,
+        "neighbour_issue": null
+      },
+      "fixture": {
+        "B7": {
+          "sloopmelding_vereist": true,
+          "minimale_meldtermijn_weken": 4
+        },
+        "B25": {
+          "bbl_225_aanwijzingscriterium_met_dak": true
+        },
+        "B27": {
+          "bbl_227_lid1b_uitzonderingsvoorwaarden": false
+        },
+        "P17": {
+          "art17_optopping_voorwaarden_gemeld": {
+            "missing": [
+              {
+                "name": "parking_shortfall"
+              },
+              {
+                "name": "discounts_insufficient"
+              },
+              {
+                "name": "onsite_impossible"
+              },
+              {
+                "name": "alternative_impossible"
+              }
+            ]
+          },
+          "art17_onderbouwing_gemeld": {
+            "missing": [
+              {
+                "name": "parking_justification"
+              }
+            ]
+          }
+        }
+      },
+      "estimates": {
+        "w_ondergeschikt": false,
+        "w_aansluiting": true,
+        "w_materiaal": false,
+        "w_ensemble": true,
+        "w_criteria": true,
+        "b_bezonning": true,
+        "b_participatie": true,
+        "b_twopager": true
+      }
+    },
+    {
+      "id": "empty",
+      "label": "E · Nieuw plan",
+      "description": "Begin zonder ingevulde feiten.",
+      "facts": {
+        "demolition": null,
+        "asbest_wordt_verwijderd": null,
+        "sloopafval_m3": null,
+        "uitzondering_vierde_lid_van_toepassing": null,
+        "verkorte_termijn_tweede_lid_van_toepassing": null,
+        "height_conflict": null,
+        "other_plan_conflict": null,
+        "parking_policy_applies": null,
+        "residential_optopping": null,
+        "new_dwellings": null,
+        "flat_roof_complex": null,
+        "max_two_storeys": null,
+        "bopa_confirmed": null,
+        "other_kader_heritage": null,
+        "parking_shortfall": null,
+        "discounts_insufficient": null,
+        "onsite_impossible": null,
+        "alternative_impossible": null,
+        "parking_justification": null,
+        "structural_evidence": null,
+        "bouwactiviteit_met_dak": null,
+        "niet_op_grond": null,
+        "hoogte_m": null,
+        "verblijfsgebied_tweede_of_hoger": null,
+        "niet_grondgebonden_buitenruimte": null,
+        "wordt_hoofdgebouw": null,
+        "weg_spoor_water_over_bouwwerk": null,
+        "gedeeltelijk_vernieuwen_veranderen_vergroten": null,
+        "draagconstructie_wijzigt": null,
+        "brandcompartimentindeling_wijzigt": null,
+        "gevelisolatie_gevelpaneel_wijzigt_buiten_spouwuitzondering": null,
+        "welstand_issue": null,
+        "vve": null,
+        "vve_consent": null,
+        "national_monument": null,
+        "ecology_risk": null,
+        "neighbour_issue": null
+      },
+      "fixture": {},
+      "estimates": {}
+    }
+  ]
+}

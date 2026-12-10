@@ -1,0 +1,40 @@
+# The situation and the articles it starts from.
+# Seeds are the national articles named in the Optopkompas source register
+# (optopkompas/legal_corpus.json, by its source id). They are a starting list from that
+# register, not a legally reviewed selection. Municipal rules (Rotterdam omgevingsplan,
+# parking policy, welstand) are not in the RegelRecht corpus yet, so they are not here.
+situation:
+  id: optopping
+  label: Optopping
+  description: Adding one or more storeys with new dwellings to an existing building.
+seeds:
+  - {law: omgevingswet, article: "5.1", topic: Two permit tracks, source: OW5}
+  - {law: omgevingswet, article: "16.55", topic: Participation, source: OR74}
+  - {law: besluit_bouwwerken_leefomgeving, article: "2.25", topic: Technical building permit, source: B25}
+  - {law: besluit_bouwwerken_leefomgeving, article: "2.27", topic: Exceptions to the technical permit, source: B27}
+  - {law: besluit_bouwwerken_leefomgeving, article: "2.17", topic: Exceptions to the technical permit, source: B27}
+  - {law: besluit_bouwwerken_leefomgeving, article: "2.22", topic: Exceptions to the technical permit, source: B27}
+  - {law: besluit_bouwwerken_leefomgeving, article: "2.29", topic: Permit-free spatial activities, source: B29}
+  - {law: besluit_bouwwerken_leefomgeving, article: "2.30", topic: Permit-free spatial activities, source: B29}
+  - {law: besluit_bouwwerken_leefomgeving, article: "5.4", topic: Verbouw level, source: B54}
+  - {law: besluit_bouwwerken_leefomgeving, article: "5.5", topic: Verbouw level, source: B54}
+  - {law: besluit_bouwwerken_leefomgeving, article: "5.9", topic: Structure and foundation, source: B59}
+  - {law: besluit_bouwwerken_leefomgeving, article: "4.12", topic: Structure and foundation, source: B59}
+  - {law: besluit_bouwwerken_leefomgeving, article: "4.13", topic: Structure and foundation, source: B59}
+  - {law: besluit_bouwwerken_leefomgeving, article: "4.14", topic: Structure and foundation, source: B59}
+  - {law: besluit_bouwwerken_leefomgeving, article: "5.13", topic: Fire safety, source: B513}
+  - {law: besluit_bouwwerken_leefomgeving, article: "5.20", topic: Insulation, source: B520}
+  - {law: besluit_bouwwerken_leefomgeving, article: "7.10", topic: Demolition notice, source: B7}
+  - {law: besluit_kwaliteit_leefomgeving, article: "8.3b", topic: Technical assessment of the permit, source: BKL3}
+  - {law: besluit_kwaliteit_leefomgeving, article: "8.0a", topic: Deviating from the plan (BOPA), source: BOPA}
+  - {law: besluit_kwaliteit_leefomgeving, article: "8.0b", topic: Deviating from the plan (BOPA), source: BOPA}
+  - {law: besluit_activiteiten_leefomgeving, article: "11.27", topic: Protected species, source: BAL}
+  - {law: besluit_activiteiten_leefomgeving, article: "11.37", topic: Protected species, source: BAL}
+  - {law: besluit_activiteiten_leefomgeving, article: "11.46", topic: Protected species, source: BAL}
+  - {law: besluit_activiteiten_leefomgeving, article: "11.54", topic: Protected species, source: BAL}
+  - {law: omgevingsregeling, article: "7.4", topic: Participation, source: OR74}
+  - {law: omgevingsregeling, article: "7.6", topic: Application documents, source: OR76}
+  - {law: burgerlijk_wetboek_boek_5, article: "37", topic: Neighbours, source: NEIGH}
+  - {law: burgerlijk_wetboek_boek_5, article: "50", topic: Neighbours, source: NEIGH}
+  - {law: burgerlijk_wetboek_boek_5, article: "139", topic: Owners' association, source: BW}
+  - {law: burgerlijk_wetboek_boek_5, article: "140", topic: Owners' association, source: BW}

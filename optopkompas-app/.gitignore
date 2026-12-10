@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-portal/
+# written by scripts/copy-assets.js on every dev, build and test run
+public/laws/
+public/model.json
+public/versie.json
+public/favicon.svg
+public/touch-icon.png

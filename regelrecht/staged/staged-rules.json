@@ -1,0 +1,27 @@
+{
+  "legal_review": false,
+  "engine_validation": false,
+  "law_sha256": "74bdecf981d0df7fb0171e31656458fb1844320f9d47366bcb18377456f46c52",
+  "rules": [
+    {
+      "article": "2.25",
+      "version": "2026-09-24",
+      "url": "https://wetten.overheid.nl/BWBR0041297/2026-09-24#Artikel2.25",
+      "text_sha256": "cf314fffef174dd003b12ad76add82618ffc99efda0d0da660839f5c434f6ce1",
+      "draft_sha256": "be926e5047671b5a851af8c55ef97b161f85a7b932dbb45760db6ddf77955a55",
+      "status": "staged_unverified_engine_validation_required",
+      "scope": "Alle zes aanwijzingscriteria a–f voor de dakroute. Uitsluitend een voorlopige aanwijzing; geen definitieve vergunningplicht. Bbl 2.26, 2.27, 2.17 en toepassingsbereik afzonderlijk. Afbakening bij verbouw juridisch te bevestigen."
+    },
+    {
+      "article": "2.27",
+      "version": "2026-09-24",
+      "url": "https://wetten.overheid.nl/BWBR0041297/2026-09-24#Artikel2.27",
+      "text_sha256": "f5d33efa79cd325e20267231d531cd6f48927efc92f1f8957af385b0c3d2c772",
+      "draft_sha256": "ffc337d32e04e259d2bf753baf44c7e6c144ba107cdd0b4e1a69eb9b73a99e4a",
+      "status": "staged_unverified_engine_validation_required",
+      "scope": "ALLEEN art. 2.27 lid 1 b van de corpusversie 2026-09-24. Lid 1 a (gevolgklasse 1), lid 2 en andere regels niet gemodelleerd. Latere wijzigingen van gevelisolatiecriteria controleren. Een false-uitkomst zegt niet dat een vergunning vereist is."
+    }
+  ],
+  "municipal_law_sha256": "8583b6a26327cbbdd4924bd3d59a9056728564206951243d19d583df0c3ac588",
+  "schema_validation": true
+}

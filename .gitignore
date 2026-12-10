@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Node
+node_modules/
+.next/
+
+# Rust (the RegelRecht engine is built outside this repo, see regelrecht/README.md)
+target/
+
+
+# Secrets and local settings
+.env*
+.claude/settings.local.json
+.claude/worktrees/
+
+# Personal data never goes in this public repo: interview notes, recordings, consent forms.
+# They live in the course OneDrive folder.
+interviews/
+consent-forms/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+.vscode/
+.idea/
+
+# Local optopping staging and engine attestation; do not commit generated source archives.
+/regelrecht/verification.json
+/regelrecht-staging*/
+
+# Disposable pinned upstream installation and generated local native receipt
+/.work/
+/regelrecht/staged/verification.json
+
+.vercel
+
+# Local output of a design review; not part of the repo
+/.design-council/

@@ -1,0 +1,20 @@
+/*
+ * Base style for text outside the nldd components, taken from
+ * NederlandseDigitaleDienst/regelrecht, frontend-poc-terugbetaalregimes (EUPL-1.2).
+ * The design system ships the font and the tokens but sets no global body font.
+ */
+:root {
+  color-scheme: light dark;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: var(--primitives-font-family-body, var(--primitives-font-family-sans-serif, system-ui, sans-serif));
+  color: var(--primitives-color-neutral-900, canvastext);
+}

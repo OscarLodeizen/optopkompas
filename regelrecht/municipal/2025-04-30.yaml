@@ -1,0 +1,94 @@
+# Course transcription of official Gemeenteblad 2025 184867, page 6; text + scoped enrichment. No legal review.
+$schema: https://raw.githubusercontent.com/NederlandseDigitaleDienst/regelrecht/refs/tags/schema-v0.8.25/schema/v0.8.25/schema.json
+$id: rotterdam_parkeernormen_2025
+name: Rotterdam — Beleidsregel Parkeernormen auto en fiets 2025 (art. 17)
+regulatory_layer: BELEIDSREGEL
+publication_date: '2025-04-29'
+valid_from: '2025-04-30'
+url: https://zoek.officielebekendmakingen.nl/gmb-2025-184867.html
+articles:
+- number: '17'
+  text: "1. Indien de kortingen op de parkeereis, bedoeld in artikel 10, artikel 11 en artikel 12, ontoereikend zijn voor\
+    \ de ontwikkeling van flexwoningen of optoppingen, kan het bevoegd gezag bij het verlenen van de omgevingsvergunning geheel\
+    \ of gedeeltelijk afwijken van de parkeereis, bedoeld in artikel 3, eerste lid en in artikel 3, vijfde lid, als:\n\n \
+    \  a. de woonontwikkeling bestaat uit StartR-flexwoningen waarbij autoparkeren op eigen terrein of in een alternatieve\
+    \ autoparkeervoorziening niet mogelijk is;\n\n   b. de woonontwikkeling bestaat uit een optopping, waarbij autoparkeren\
+    \ op eigen terrein of in een alternatieve autoparkeervoorziening niet mogelijk is.\n\n2. De ontwikkelaar levert een onderbouwing\
+    \ aan waarom de parkeereis met toegepaste kortingen niet op eigen terrein of in een alternatieve parkeervoorziening opgelost\
+    \ kan worden. In deze onderbouwing maakt de ontwikkelaar ook de gevolgen voor de parkeerdruk op straat inzichtelijk.\n\
+    \n3. Bewoners van StartR-flexwoningen en opgetopte woningen komen bij een afwijking van de parkeereis op grond van artikel\
+    \ 17 in aanmerking voor een parkeervergunning op straat. Het aantal uit te geven parkeervergunningen is gemaximeerd conform\
+    \ de parkeereis na aftrek van eventuele kortingen, verminderd met het aantal parkeerplaatsen dat op eigen terrein gerealiseerd\
+    \ kan worden."
+  url: https://zoek.officielebekendmakingen.nl/gmb-2025-184867.pdf#page=6
+  machine_readable:
+    execution:
+      produces:
+        legal_character: INFORMATIEF
+        decision_type: GEEN_BESLUIT
+      parameters:
+      - name: parking_policy_applies
+        type: boolean
+        required: false
+        description: Vastgesteld dat deze beleidsregel en een resterende autoparkeereis van toepassing zijn; artikel 2, 4,
+          5 lid 3 en 23 vooraf controleren.
+      - name: residential_optopping
+        type: boolean
+        required: false
+        description: Woonontwikkeling bestaande uit optopping (nieuwe bouwlagen op bestaand gebouw; artikel 1 en 17 lid 1
+          b).
+      - name: parking_shortfall
+        type: boolean
+        required: false
+        description: Resterend tekort aan de toepasselijke autoparkeereis vastgesteld.
+      - name: discounts_insufficient
+        type: boolean
+        required: false
+        description: Toepasselijke kortingen artikel 10–12 ontoereikend.
+      - name: onsite_impossible
+        type: boolean
+        required: false
+        description: Autoparkeren op eigen terrein niet mogelijk om resterende eis op te lossen.
+      - name: alternative_impossible
+        type: boolean
+        required: false
+        description: Autoparkeren in alternatieve voorziening niet mogelijk om resterende eis op te lossen; artikel 15.
+      - name: parking_justification
+        type: boolean
+        required: false
+        description: Onderbouwing zoals vereist door lid 2 beschikbaar, inclusief gevolgen voor parkeerdruk op straat.
+      output:
+      - name: art17_optopping_voorwaarden_gemeld
+        type: boolean
+        description: Gemelde voorwaarden voor het onderzoeken van art. 17 lid 1 b; geen beslissing over afwijking.
+      - name: art17_onderbouwing_gemeld
+        type: boolean
+        description: Is onderbouwing lid 2 gemeld? Geen inhoudelijke toets.
+      actions:
+      - output: art17_optopping_voorwaarden_gemeld
+        value:
+          operation: AND
+          conditions:
+          - operation: EQUALS
+            subject: $parking_policy_applies
+            value: true
+          - operation: EQUALS
+            subject: $residential_optopping
+            value: true
+          - operation: EQUALS
+            subject: $parking_shortfall
+            value: true
+          - operation: EQUALS
+            subject: $discounts_insufficient
+            value: true
+          - operation: EQUALS
+            subject: $onsite_impossible
+            value: true
+          - operation: EQUALS
+            subject: $alternative_impossible
+            value: true
+      - output: art17_onderbouwing_gemeld
+        value:
+          operation: EQUALS
+          subject: $parking_justification
+          value: true

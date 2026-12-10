@@ -1,0 +1,42 @@
+{
+  "sources": [
+    {
+      "path": "sources/national/regulation/nl/amvb/besluit_bouwwerken_leefomgeving/2026-09-24.yaml",
+      "sha256": "d867c5cc5253edfdbea66bffc6f70e5e296986daa47edda6d062089314d7abfb",
+      "law": "besluit_bouwwerken_leefomgeving",
+      "version": "2026-09-24",
+      "articles": 600,
+      "url": "https://wetten.overheid.nl/BWBR0041297/2026-09-24"
+    },
+    {
+      "path": "sources/national/regulation/nl/amvb/besluit_kwaliteit_leefomgeving/2026-10-01.yaml",
+      "sha256": "a1a3e2547ffa89e4af2676b2155b0004fb91ae2004e6bc301510eaf7f854fb6f",
+      "law": "besluit_kwaliteit_leefomgeving",
+      "version": "2026-10-01",
+      "articles": 765,
+      "url": "https://wetten.overheid.nl/BWBR0041313/2026-10-01"
+    },
+    {
+      "path": "sources/national/regulation/nl/wet/omgevingswet/2026-07-01.yaml",
+      "sha256": "77923076e378536f5589c4078e681aaf5802de1d29b03f0c2c25d92d4065cc6a",
+      "law": "omgevingswet",
+      "version": "2026-07-01",
+      "articles": 720,
+      "url": "https://wetten.overheid.nl/BWBR0037885/2026-07-01"
+    },
+    {
+      "path": "sources/rotterdam/kader-optoppen.pdf",
+      "sha256": "803fbfc2ad3062907806ddc481c6d80b429dfce42a53dc7f0bffba09917b7e76"
+    },
+    {
+      "path": "sources/rotterdam/omgevingsplan.pdf",
+      "sha256": "263309307912d143bff571383b1a553ebcb9a5b75079dadbe5ec4969fe3aba56"
+    },
+    {
+      "path": "sources/rotterdam/parkeernormen-2025.pdf",
+      "sha256": "3c449c513008d9ddd9c4e5c7aa88a694dd172e6afb2015c4c419a3bfe5a44c6f"
+    }
+  ],
+  "note": "Exact bytes from uploaded files; commit identity of corpus archive not independently established.",
+  "legal_review": false
+}
